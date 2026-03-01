@@ -1,4 +1,4 @@
-# <img width="451" height="154" alt="image" src="https://github.com/user-attachments/assets/fda8cc1d-2a5b-45cb-926b-9d82a7866624" />
+# <img width="451" alt="image" src="https://github.com/user-attachments/assets/fda8cc1d-2a5b-45cb-926b-9d82a7866624" />
 
 ## Proyecto GraphHired: Asistente de Empleabilidad Proactivo
 
