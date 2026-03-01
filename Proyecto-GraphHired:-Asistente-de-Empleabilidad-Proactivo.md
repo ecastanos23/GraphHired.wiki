@@ -1,4 +1,4 @@
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/4e8bab05-d715-4923-98e0-b3f1d9aef94f" />
+<img width="892" alt="Logos Proyecto" src="https://github.com/user-attachments/assets/1587b011-0085-4d71-9ec5-298d6c0b288c" />
 
 Bienvenido a la documentación oficial de **GraphHired**. Este proyecto es una solución desarrollada para el reto **Profile Manager (Magneto)** en la Universidad EAFIT. 
 
