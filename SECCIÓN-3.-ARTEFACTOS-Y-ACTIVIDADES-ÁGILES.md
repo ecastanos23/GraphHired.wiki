@@ -94,13 +94,16 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 
 ## User Story Mapping:
 
-| Épica (Epic) | Funcionalidad (Feature) | Historia de Usuario (User Story) | Prioridad |
-| :--- | :--- | :--- | :--- |
-| **Gestión de Perfil** | Extracción automática | Como candidato, quiero subir mi CV en PDF para que el Agente extraiga mis habilidades sin llenar formularios. | Alta (MVP) |
-| **Matching** | Análisis semántico | Como sistema, quiero comparar los vectores del perfil con las vacantes para calcular un % de compatibilidad. | Alta (MVP) |
-| **Postulación** | Dashboard Kanban | Como candidato, quiero ver el estado de mis postulaciones en un tablero para tener trazabilidad. | Media |
-### 3.3 Backlog de producto
-> *(Revisar Project en el repositorio)*
+# USER STORY MAPPING – SISTEMA WEB
+
+| NIVEL / FLUJO | REGISTRO | INICIO DE SESIÓN | DASHBOARD | GESTIÓN DE SOLICITUDES | CONFIRMACIÓN |
+|---------------|----------|-----------------|------------|------------------------|--------------|
+| **User Activity** | Crear cuenta | Autenticarse | Navegar sistema | Crear / Registrar información | Ver resultado |
+| **User Tasks** | - Ingresar datos<br>- Validar información<br>- Crear contraseña | - Ingresar correo<br>- Ingresar contraseña<br>- Validar credenciales | - Visualizar menú<br>- Seleccionar opción | - Completar formulario<br>- Guardar datos<br>- Enviar solicitud | - Mostrar mensaje éxito<br>- Redirigir al dashboard |
+| **Release 1 (MVP)** | Registro básico | Login básico | Dashboard simple | Crear solicitud básica | Confirmación simple |
+| **Release 2** | Validación avanzada | Recuperar contraseña | Filtros y búsqueda | Editar solicitudes | Historial de operaciones |
+| **Release 3** | Verificación por correo | Autenticación 2FA | Panel personalizado | Adjuntar archivos | Notificaciones automáticas |
+
 
 ---
 
