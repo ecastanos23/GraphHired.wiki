@@ -94,8 +94,6 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 
 ## User Story Mapping:
 
-# USER STORY MAPPING – SISTEMA WEB
-
 | NIVEL / FLUJO | REGISTRO | INICIO DE SESIÓN | DASHBOARD | GESTIÓN DE SOLICITUDES | CONFIRMACIÓN |
 |---------------|----------|-----------------|------------|------------------------|--------------|
 | **User Activity** | Crear cuenta | Autenticarse | Navegar sistema | Crear / Registrar información | Ver resultado |
