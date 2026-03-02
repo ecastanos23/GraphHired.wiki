@@ -92,7 +92,7 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 
 ---
 
-**User Story Mapping:**
+# User Story Mapping:
 
 | Épica (Epic) | Funcionalidad (Feature) | Historia de Usuario (User Story) | Prioridad |
 | :--- | :--- | :--- | :--- |
