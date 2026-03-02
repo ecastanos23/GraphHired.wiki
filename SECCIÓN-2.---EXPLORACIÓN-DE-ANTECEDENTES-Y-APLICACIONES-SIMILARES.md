@@ -23,9 +23,6 @@ Tiene lógica de matching continuo + perfil vivo + recomendaciones automáticas,
 Se diferencia en que Magnet.me se enfoca en el matching entre candidatos y empresas como una red profesional inteligente, mientras que nuestro proyecto busca automatizar todo el ciclo de búsqueda laboral mediante agentes especializados que analizan el perfil, estructuran la información, ejecutan postulaciones y mantienen trazabilidad detallada de cada acción.
 
 <img width="1478" height="916" alt="image" src="https://github.com/user-attachments/assets/3ce0276b-949d-4b76-a96c-229a19ef83e1" />
-<img width="1478" height="916" alt="image" src="https://github.com/user-attachments/assets/3ce0276b-949d-4b76-a96c-229a19ef83e1" />
-
-<img width="766" height="576" alt="image" src="https://github.com/user-attachments/assets/fc4c1c4d-a637-448d-9691-3bb506cd2328" />
 <img width="766" height="576" alt="image" src="https://github.com/user-attachments/assets/fc4c1c4d-a637-448d-9691-3bb506cd2328" />
 
 ---
@@ -52,9 +49,6 @@ Replica la lógica del agente de vacantes + normalización de dataset, es decir,
 Se diferencia en que HiringCafe se centra principalmente en recolectar y filtrar vacantes usando IA, mientras que nuestra solución no solo obtiene y normaliza ofertas sino que también conecta esa información con agentes que toman decisiones, simulan postulaciones y gestionan el proceso completo del candidato.
 
 <img width="2048" height="1015" alt="image" src="https://github.com/user-attachments/assets/97605e53-1c8d-40a4-9fca-41de92c6e892" />
-<img width="2048" height="1015" alt="image" src="https://github.com/user-attachments/assets/97605e53-1c8d-40a4-9fca-41de92c6e892" />
-
-<img width="1920" height="923" alt="image" src="https://github.com/user-attachments/assets/0751fa11-6cdf-4c0d-a94f-d1cf13f9fdab" />
 <img width="1920" height="923" alt="image" src="https://github.com/user-attachments/assets/0751fa11-6cdf-4c0d-a94f-d1cf13f9fdab" />
 
 ---
@@ -82,7 +76,4 @@ Se acerca al agente de postulación + seguimiento, porque automatiza interacció
 Se diferencia en que Fetcher automatiza tareas de reclutamiento desde la perspectiva de las empresas (sourcing y contacto de talento), mientras que nuestro proyecto está orientado al candidato y propone una arquitectura multi-agente que acompaña todo el proceso con seguimiento, memoria del estado y un panel de trazabilidad que explica qué hizo el sistema y por qué.
 
 <img width="1873" height="1008" alt="image" src="https://github.com/user-attachments/assets/a2d3a6a4-3c53-46c2-949f-0274b8e1acfa" />
-<img width="1873" height="1008" alt="image" src="https://github.com/user-attachments/assets/a2d3a6a4-3c53-46c2-949f-0274b8e1acfa" />
-
-<img width="960" height="460" alt="image" src="https://github.com/user-attachments/assets/dca56ce1-c75b-4858-b6bd-06ce37ecd9b6" />
 <img width="960" height="460" alt="image" src="https://github.com/user-attachments/assets/dca56ce1-c75b-4858-b6bd-06ce37ecd9b6" />
