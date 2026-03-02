@@ -32,7 +32,6 @@ Para llevar esto a cabo, el equipo ha definido el siguiente stack tecnológico:
 ### 1.4 Descripción del proceso de interacción
 <img width="1322" alt="image" src="https://github.com/user-attachments/assets/0148a622-914a-4b6b-b1f1-8dfdf6b27051" />
 
-### Escenarios De uso
 <img width="1322" alt="image" src="https://github.com/user-attachments/assets/7e4ed490-59cd-4b7b-8b80-643b2aca9e23" />
 <img width="1322" alt="image" src="https://github.com/user-attachments/assets/1a4aab6d-a72c-4f93-80de-4e2971bc3783" />
 <img width="1322"  alt="image" src="https://github.com/user-attachments/assets/57c7b149-e62e-49ab-bad4-96319ff907db" />
