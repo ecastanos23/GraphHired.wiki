@@ -1,7 +1,7 @@
-<img width="851" height="688" alt="image" src="https://github.com/user-attachments/assets/d1ca285e-8f13-465e-a275-f97b179c0634" />
-<img width="857" height="667" alt="image" src="https://github.com/user-attachments/assets/6acab470-25f2-4c91-bde0-77203fd13057" />
-<img width="1254" height="782" alt="image" src="https://github.com/user-attachments/assets/5c26ae87-c30f-4a79-a0ae-f2c9906b2956" />
-<img width="443" height="670" alt="image" src="https://github.com/user-attachments/assets/3d947d55-e763-4314-93de-ee3182fd98cd" />
+<img width="851"  alt="image" src="https://github.com/user-attachments/assets/d1ca285e-8f13-465e-a275-f97b179c0634" />
+<img width="857"  alt="image" src="https://github.com/user-attachments/assets/6acab470-25f2-4c91-bde0-77203fd13057" />
+<img width="1254"  alt="image" src="https://github.com/user-attachments/assets/5c26ae87-c30f-4a79-a0ae-f2c9906b2956" />
+<img width="443" alt="image" src="https://github.com/user-attachments/assets/3d947d55-e763-4314-93de-ee3182fd98cd" />
 
 # Escenario de Uso – Flujo Principal del Sistema
 
