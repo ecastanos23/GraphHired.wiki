@@ -81,8 +81,8 @@ Una vez autenticado, el usuario accede al dashboard principal, donde puede:
 ## Resumen del Flujo General
 
 Inicio → Registro / Login → Autenticación → Dashboard → Acción → Confirmación → Fin
-<img width="851"  alt="image" src="https://github.com/user-attachments/assets/d1ca285e-8f13-465e-a275-f97b179c0634" />
-<img width="857"  alt="image" src="https://github.com/user-attachments/assets/6acab470-25f2-4c91-bde0-77203fd13057" />
-<img width="1254"  alt="image" src="https://github.com/user-attachments/assets/5c26ae87-c30f-4a79-a0ae-f2c9906b2956" />
-<img width="443" alt="image" src="https://github.com/user-attachments/assets/3d947d55-e763-4314-93de-ee3182fd98cd" />
+
+<img width="2319"  alt="image" src="https://github.com/user-attachments/assets/3668ea2b-d5d4-4b92-87c9-83ce9dc1d09c" />
+<img width="2319"  alt="image" src="https://github.com/user-attachments/assets/1651386b-ec2a-46c3-86b9-f8023f77b1a3" />
+
 
