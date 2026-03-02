@@ -92,6 +92,13 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 
 ---
 
+**User Story Mapping:**
+
+| Épica (Epic) | Funcionalidad (Feature) | Historia de Usuario (User Story) | Prioridad |
+| :--- | :--- | :--- | :--- |
+| **Gestión de Perfil** | Extracción automática | Como candidato, quiero subir mi CV en PDF para que el Agente extraiga mis habilidades sin llenar formularios. | Alta (MVP) |
+| **Matching** | Análisis semántico | Como sistema, quiero comparar los vectores del perfil con las vacantes para calcular un % de compatibilidad. | Alta (MVP) |
+| **Postulación** | Dashboard Kanban | Como candidato, quiero ver el estado de mis postulaciones en un tablero para tener trazabilidad. | Media |
 ### 3.3 Backlog de producto
 > *(Revisar Project en el repositorio)*
 
