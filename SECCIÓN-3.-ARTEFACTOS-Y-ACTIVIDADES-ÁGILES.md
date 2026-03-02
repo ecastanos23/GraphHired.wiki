@@ -1,4 +1,19 @@
-# Visioning: GraphHired
+# 3.1 Ceremonias Ágiles
+
+1. **Sprint Planning (Planeación del Sprint):**
+   * **Qué hacen:** Al inicio de cada ciclo (por ejemplo, cada semana), el equipo se reúne para decidir qué "agente" o qué parte de la interfaz van a construir.
+
+2. **Weekly Stand-up (Reunión Diaria):**
+   * **Qué hacen:** Una reunión de aproximadamente 15 minutos (puede ser por WhatsApp o Discord) para mantener la correcta comunicación entre los integrantes y ver si alguno necesita apoyo en su área.
+
+3. **Sprint Review (Demostración):**
+   * **Qué hacen:** Al final del sprint, se presenta lo que se construye.
+
+4. **Sprint Retrospective (Retrospectiva):**
+   * **Qué hacen:** Una charla honesta sobre cómo trabajó el equipo.
+
+---
+# 3.2 Visioning: GraphHired
 
 ## Vision
 
@@ -74,3 +89,14 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 | **Alcanzable (Attainable)** | **¿Cómo se puede alcanzar el objetivo?**<br><br>Utilizando un stack de **FastAPI** para el backend, **LangGraph** para la lógica agéntica y **PostgreSQL** con **pgvector** para la persistencia y búsqueda vectorial. |
 | **Relevante (Relevant)** | **¿El objetivo satisfará las necesidades a corto y largo plazo?**<br><br>Sí, resuelve la fricción de registro en Magneto (corto plazo) y crea una infraestructura de IA escalable para futuros agentes de entrevista (largo plazo). |
 | **Temporal (Timely)** | **¿Cuándo se alcanzará el objetivo?**<br><br>La estabilización del ambiente y la **Prueba de Concepto (PoC)** deben estar finalizadas al cierre del **Sprint 1**. |
+
+---
+
+# 3.3 Backlog de producto
+> *(Revisar Project en el repositorio)*
+
+---
+
+# 3.4 Sprint Backlog
+> *(Revisar Issues en el repositorio)*
+
