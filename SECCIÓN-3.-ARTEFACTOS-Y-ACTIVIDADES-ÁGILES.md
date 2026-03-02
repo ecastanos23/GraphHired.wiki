@@ -70,7 +70,7 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 | Categoría | Pregunta Guía |
 | :--- | :--- |
 | **Específico (Specific)** | **¿Qué se quiere lograr?**<br><br>Desarrollar un MVP funcional de una arquitectura agéntica que automatice el perfilamiento y matching de candidatos para Magneto 365. |
-| **Medible (Measurable)** | **¿Cómo sabrás cuándo has alcanzado tu objetivo?**<br><br>El sistema debe procesar exitosamente un CV, extraer 5+ habilidades clave y realizar un match semántico contra un dataset de 20 vacantes reales. |
+| **Medible (Measurable)** | **¿Cómo se sabrá cuándo se haya alcanzado el objetivo?**<br><br>El sistema debe procesar exitosamente un CV, extraer 5+ habilidades clave y realizar un match semántico contra un dataset de 20 vacantes reales. |
 | **Alcanzable (Attainable)** | **¿Cómo se puede alcanzar el objetivo?**<br><br>Utilizando un stack de **FastAPI** para el backend, **LangGraph** para la lógica agéntica y **PostgreSQL** con **pgvector** para la persistencia y búsqueda vectorial. |
 | **Relevante (Relevant)** | **¿El objetivo satisfará las necesidades a corto y largo plazo?**<br><br>Sí, resuelve la fricción de registro en Magneto (corto plazo) y crea una infraestructura de IA escalable para futuros agentes de entrevista (largo plazo). |
 | **Temporal (Timely)** | **¿Cuándo se alcanzará el objetivo?**<br><br>La estabilización del ambiente y la **Prueba de Concepto (PoC)** deben estar finalizadas al cierre del **Sprint 1**. |
