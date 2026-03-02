@@ -1,4 +1,4 @@
-[Prueba de concepto.mp4](https://eafit-my.sharepoint.com/:v:/g/personal/ecastanos_eafit_edu_co/IQAcKJ4w2vV2SLYEIfqR5JD3AfAZDUaqLRgDhVTM38Dk2qw?e=HELKt0)
+[Video Prueba de concepto.mp4](https://eafit-my.sharepoint.com/:v:/g/personal/ecastanos_eafit_edu_co/IQAcKJ4w2vV2SLYEIfqR5JD3AfAZDUaqLRgDhVTM38Dk2qw?e=HELKt0)
 ### 5.1 Entradas (datos ingresados por el usuario o recibidos desde una fuente externa)
 
 * **Acción:** En el Frontend (`localhost:3000`), crea un formulario simple con un `textarea` para el CV y campos para "Salario Esperado" y "Modalidad".
@@ -19,7 +19,6 @@ En el Backend (`localhost:8001`), el endpoint `POST /candidates/upload_cv` debe 
 
 ### 5.3 Salida (resultado visible: pantalla, reporte, notificación, confirmación, respuesta del sistema)
 
-> **Nota para la entrega:** Realice un video de aproximadamente 5 minutos donde explique el problema, la propuesta de solución y demuestre esta prueba de concepto.
 
 * **Confirmación:** El Backend retorna un JSON con el `id` del registro creado.
 * **Interfaz:** El Frontend recibe el éxito y muestra una notificación (Toast) indicando: *"Perfil procesado exitosamente por el Agente de Grafo"*.
