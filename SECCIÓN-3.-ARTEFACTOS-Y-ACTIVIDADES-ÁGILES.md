@@ -1,4 +1,4 @@
-# 3.1 Ceremonias Ágiles
+### 3.1 Ceremonias Ágiles
 
 1. **Sprint Planning (Planeación del Sprint):**
    * **Qué hacen:** Al inicio de cada ciclo (por ejemplo, cada semana), el equipo se reúne para decidir qué "agente" o qué parte de la interfaz van a construir.
@@ -13,7 +13,7 @@
    * **Qué hacen:** Una charla honesta sobre cómo trabajó el equipo.
 
 ---
-# 3.2 Visioning: GraphHired
+### 3.2 Visioning: GraphHired
 
 ## Vision
 
@@ -92,11 +92,11 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 
 ---
 
-# 3.3 Backlog de producto
+### 3.3 Backlog de producto
 > *(Revisar Project en el repositorio)*
 
 ---
 
-# 3.4 Sprint Backlog
+### 3.4 Sprint Backlog
 > *(Revisar Issues en el repositorio)*
 
