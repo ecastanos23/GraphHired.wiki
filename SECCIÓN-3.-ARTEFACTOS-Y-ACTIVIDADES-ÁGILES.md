@@ -104,6 +104,9 @@ GraphHired transforma la experiencia de búsqueda de empleo al convertir al cand
 
 
 ---
+### 3.3 Backlog
+> *(Revisar Backlog en el repositorio)*
+---
 
 ### 3.4 Sprint Backlog
 > *(Revisar Issues en el repositorio)*
