@@ -55,29 +55,19 @@
 
 ## SECCIÓN 4: PLANIFICACIÓN SPRINT ACTUAL
 
-### 4.1 Objetivos del sprint
-- [Objetivo 1]
-- [Objetivo 2]
-- [Objetivo 3]
-
-### 4.2 Backlog estimado
-[User stories con puntos]
-
 ---
 
 ## SECCIÓN 5: ASPECTOS ESTRUCTURALES Y ARQUITECTÓNICOS
 
-### 5.1 Diagrama de arquitectura
+### 5.1 Diagrama "titulo"
 <img width="2068"  alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/ee1b27ef-cddf-4b30-b16c-b634ce331374" />
 
 
-### 5.2 Componentes principales
-- Backend: [Detalles]
-- Frontend: [Detalles]
-- Base de datos: [Detalles]
+### 5.2 texto
 
-### 5.3 Decisiones arquitectónicas
-[Justificaciones técnicas]
+
+### 5.3 texto
+
 
 ---
 
