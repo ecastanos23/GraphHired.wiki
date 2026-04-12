@@ -56,7 +56,7 @@
 ## SECCIÓN 4: PLANIFICACIÓN SPRINT ACTUAL
 ### 4.1. Historias de Usuario Seleccionadas
 
-Para este primer Sprint, el objetivo principal es la validación técnica de la arquitectura (MVP Base), la habilitación de la persistencia semántica y el establecimiento de estándares de calidad. Las siguientes Historias de Usuario (HU) y Requisitos No Funcionales (HU NF) han sido extraídas directamente del backlog oficial y sincronizadas con los Issues cerrados en el repositorio de GitHub.
+Para este Sprint, el objetivo principal es la validación técnica de la arquitectura (MVP Base), la habilitación de la persistencia semántica y el establecimiento de estándares de calidad. Las siguientes Historias de Usuario (HU) y Requisitos No Funcionales (HU NF) han sido extraídas directamente del backlog oficial y sincronizadas con los Issues cerrados en el repositorio de GitHub.
 
 | ID (Issue) | ID (HU) | Historia de Usuario | Story Points | Impacto Arquitectónico |
 | :--- | :--- | :--- | :--- | :--- |
