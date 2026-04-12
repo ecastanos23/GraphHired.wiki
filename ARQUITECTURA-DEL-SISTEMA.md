@@ -144,8 +144,6 @@ El desarrollo actual representa aproximadamente el 50% del producto final (MVP C
 <img width="2531" alt="image" src="https://github.com/user-attachments/assets/7fb5dd72-98fb-4149-891b-bef74beff533" />
 <img width="2493" alt="image" src="https://github.com/user-attachments/assets/1479f1d7-ea69-4242-9cc3-78d9f380bf83" />
 <img width="2519" alt="image" src="https://github.com/user-attachments/assets/be32c27d-58e4-4c80-b046-9f3f6a6772cb" />
-<img width="2528" alt="image" src="https://github.com/user-attachments/assets/152d49f7-ec9e-4fa1-84ea-5471e7c49073" />
-
 
 ---
 
