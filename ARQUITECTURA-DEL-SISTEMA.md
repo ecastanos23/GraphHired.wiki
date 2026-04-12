@@ -129,6 +129,16 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 
 ### 5.3 Diagrama de Componentes y Diagrama Despligue
 
+### 5.4 Estilos Arquitectónicos Usados 
+
+| Característica | Definición y Justificación Técnica |
+| :--- | :--- |
+| **Tipo Aplicación** | **Web (Responsive / Mobile First)** |
+| **Estilo Arquitectónico** | **1. Client/Server (Implementación):**<br>• *Justificación:* Separa físicamente la capa de presentación (UI) de la lógica de procesamiento intensivo (generación de embeddings y matching).<br>• *Implicaciones:* Permite escalar el servidor backend de manera independiente si el procesamiento de IA requiere más recursos, manteniendo el cliente ligero.<br><br>**2. Layered - Arquitectura Limpia (Estructura):**<br>• *Justificación:* El backend aísla las responsabilidades en capas distintas: Rutas (API), Servicios (Lógica de negocio/IA) y Repositorios (Persistencia).<br>• *Implicaciones:* Alta mantenibilidad. Permite reemplazar componentes externos (como se evidenció al cambiar el proveedor de embeddings a Gemini) sin alterar el resto del sistema. |
+| **Lenguaje programación** | • **Python:** Para el backend, manejo de lógica asíncrona y procesamiento de IA.<br>• **TypeScript / JavaScript:** Para la reactividad y construcción de interfaces en el frontend.<br>• **SQL:** Para la gestión de datos relacionales y consultas de similitud (vectores). |
+| **Aspectos técnicos** | • **Base de Datos Relacional y Vectorial:** Uso de PostgreSQL con la extensión `pgvector` para persistir datos tradicionales y arreglos matemáticos de 1536 dimensiones.<br>• **Contenerización y Redes:** Orquestación con Docker Compose, aislando servicios en redes privadas y exponiendo solo los puertos estrictamente necesarios (3000 y 8000).<br>• **Procesamiento Asíncrono:** Delegación de la comunicación con APIs de terceros (Gemini) a tareas en segundo plano para evitar el bloqueo del *Event Loop* del servidor. |
+| **Frameworks** | • **FastAPI:** Framework principal para la construcción robusta y asíncrona de la API REST.<br>• **Next.js y React:** Frameworks para el renderizado del lado del servidor (SSR) y la creación de la interfaz de usuario.<br>• **SQLAlchemy:** ORM (Object-Relational Mapping) para la interacción segura con la base de datos.<br>• **TailwindCSS:** Para la estilización ágil y responsiva del frontend. |
+
 ---
 
 ## SECCIÓN 6: AVANCES EN FUNCIONALIDAD Y DEMOSTRACIÓN
