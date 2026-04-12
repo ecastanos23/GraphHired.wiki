@@ -105,11 +105,105 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 <img width="2068"  alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/ee1b27ef-cddf-4b30-b16c-b634ce331374" />
 
 
-### 5.2 texto
+### 5.2 Componentes Principales
+**Backend**
+
+El backend está desarrollado con FastAPI, proporcionando una API REST para la interacción con el sistema.
+
+Se estructura en los siguientes módulos:
+
+_agents/_
+Contiene los agentes inteligentes encargados de procesar la lógica del sistema:
+ProfileAgent: analiza CVs y extrae habilidades
+VacancyAgent: normaliza vacantes y genera embeddings
+ApplicationAgent: ejecuta postulaciones y calcula compatibilidad
+TrackingAgent: gestiona seguimiento y notificaciones
+_api/_
+Define los endpoints REST para:
+Gestión de candidatos
+Gestión de vacantes
+Aplicaciones
+Matching
+_orchestrator/_
+Implementa el flujo de ejecución mediante LangGraph, coordinando los agentes a través de un grafo de estados.
+_db/_
+Contiene los modelos de datos y scripts SQL para la base de datos.
+**Frontend**
+
+El frontend está desarrollado con Next.js y TailwindCSS.
+
+Funciones principales:
+
+Interfaz para registro de candidatos
+Visualización de vacantes
+Consulta de resultados de matching
+Interacción con la API mediante HTTP
+Base de Datos
+
+Se utiliza PostgreSQL con la extensión pgvector.
+
+Características principales:
+
+Almacenamiento estructurado de:
+candidatos
+CVs
+vacantes
+aplicaciones
+logs de agentes
+Uso de embeddings vectoriales:
+cv_embedding
+vacancy.embedding
+Soporte para búsqueda semántica mediante:
+operador <=> (distancia coseno)
+índice ivfflat para optimización
 
 
-### 5.3 texto
+### 5.3 Decisiones Arquitectónicas
+**Uso de FastAPI**
 
+Se selecciona FastAPI por su alto rendimiento, soporte nativo para asincronía y generación automática de documentación (Swagger), lo que facilita pruebas y desarrollo rápido de APIs.
+
+**Arquitectura basada en agentes**
+
+El sistema se diseña como un conjunto de agentes especializados para desacoplar responsabilidades:
+
+Permite escalabilidad funcional
+Facilita mantenimiento
+Mejora la extensibilidad del sistema
+**Uso de LangGraph**
+
+Se utiliza LangGraph para modelar el flujo del sistema como un grafo de estados:
+
+Permite orquestar múltiples agentes
+Facilita el control del flujo de ejecución
+Mejora la trazabilidad del procesamiento
+**PostgreSQL + pgvector**
+
+Se elige PostgreSQL por su robustez y soporte para datos estructurados, complementado con pgvector para capacidades de búsqueda semántica:
+
+Permite comparar candidatos y vacantes mediante embeddings
+Mejora la precisión del matching
+Integra datos relacionales y vectoriales en un solo sistema
+**Separación por capas**
+
+La arquitectura se divide en capas:
+
+API (interfaz externa)
+Lógica (agentes y servicios)
+Persistencia (base de datos)
+
+Esto permite:
+
+Escalabilidad
+Modularidad
+Facilidad de pruebas
+**Uso de Docker**
+
+Se emplea Docker para:
+
+Estandarizar el entorno
+Facilitar despliegue
+Integrar servicios (backend + base de datos)
 
 ---
 
