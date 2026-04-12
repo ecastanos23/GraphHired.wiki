@@ -54,7 +54,7 @@
 ---
 
 ## SECCIÓN 4: PLANIFICACIÓN SPRINT ACTUAL
-### 1. Historias de Usuario Seleccionadas (Sprint 1)
+### 4.1. Historias de Usuario Seleccionadas
 
 Para este primer Sprint, el objetivo principal es la validación técnica de la arquitectura (MVP Base), la habilitación de la persistencia semántica y el establecimiento de estándares de calidad. Las siguientes Historias de Usuario (HU) y Requisitos No Funcionales (HU NF) han sido extraídas directamente del backlog oficial y sincronizadas con los Issues cerrados en el repositorio de GitHub.
 
@@ -70,7 +70,7 @@ Para este primer Sprint, el objetivo principal es la validación técnica de la 
 
 ---
 
-### 2. Evidencias de Ceremonias y Alineación
+### 4.2. Evidencias de Ceremonias y Alineación
 
 El equipo ha mantenido una comunicación constante para mitigar riesgos técnicos y alinear el progreso con las expectativas del negocio.
 
@@ -88,7 +88,7 @@ Validaciones sobre el modelo de agentes y las decisiones de Clean Architecture p
 
 ---
 
-### 3. Trazabilidad en GitHub Projects
+### 4.3. Trazabilidad en GitHub Projects
 
 El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual refleja la finalización exitosa de las historias clave del Sprint 1, cerrando los Issues correspondientes a los módulos de Perfil, Matching y Experiencia.
 
