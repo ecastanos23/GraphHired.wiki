@@ -129,9 +129,11 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 <img width="908" height="572" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/da811c37-1f2f-4e18-ae86-58131c36d274" />
 
 
-### 5.3 Diagrama de Componentes y Diagrama Despligue
+### 5.3 Diagrama de Componentes y Diagrama Despliegue
+* **Componentes**
 <img width="698" height="987" alt="mermaid-diagram (6)" src="https://github.com/user-attachments/assets/5e32eeae-b499-4582-89c9-bdafdff3d819" />
 
+* **Despliegue**
 <img width="428" height="987" alt="mermaid-diagram (7)" src="https://github.com/user-attachments/assets/bb4b3745-91b5-48c3-a67e-966057b54c0d" />
 
 ---
