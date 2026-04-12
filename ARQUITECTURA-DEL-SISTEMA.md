@@ -50,13 +50,13 @@ Al finalizar el Sprint 1, el equipo llevó a cabo la ceremonia de retrospectiva 
 
 **Técnica Utilizada:** Se aplicó la técnica **Start / Stop / Continue (Empezar a, Dejar de, Continuar)**, la cual permite clasificar las acciones de manera pragmática y enfocada en la mejora continua de los procesos de ingeniería.
 
-#### **3.1. Inconvenientes Presentados durante el Sprint 1**
+### **3.1. Inconvenientes Presentados durante el Sprint 1**
 Durante la ejecución de este ciclo, el equipo enfrentó tres retos técnicos principales que afectaron la velocidad temporalmente:
 * **Sincronización de Volúmenes en Docker (Windows/WSL2):** El servidor de desarrollo de Next.js (Frontend) presentó caídas constantes por problemas de lectura de archivos (*Turbopack polling*) al ejecutarse dentro del contenedor.
 * **Incompatibilidad de Drivers de Base de Datos:** Se presentó un error 500 en el Backend debido a que SQLAlchemy estaba recibiendo parámetros de SQLite (`check_same_thread`) en una conexión configurada para PostgreSQL.
 * **Limitaciones de Proveedor de IA:** La integración inicial con OpenAI/LlamaIndex generó bloqueos por restricciones de la API Key, obligando a pivotar la arquitectura de embeddings hacia **Gemini** de forma reactiva.
 
-#### **3.2. Listado de Acciones de Mejora (Action Items)**
+### **3.2. Listado de Acciones de Mejora (Action Items)**
 
 Con base en la técnica *Start/Stop/Continue*, se definieron las siguientes acciones para aplicar a partir del Sprint 2:
 
