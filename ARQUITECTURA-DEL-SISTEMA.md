@@ -122,19 +122,12 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 ## SECCIÓN 5: ASPECTOS ESTRUCTURALES Y ARQUITECTÓNICOS
 
 ### 5.1 Diagrama de Clases de Diseño
-<img width="1037" height="1146" alt="mermaid-diagram (4)" src="https://github.com/user-attachments/assets/4e11bb35-ac99-408b-9d9a-d0eb050f42e0" />
 
 
 ### 5.2 Diagrama de Entidad - Relación
-<img width="908" height="572" alt="mermaid-diagram (5)" src="https://github.com/user-attachments/assets/da811c37-1f2f-4e18-ae86-58131c36d274" />
 
 
-### 5.3 Diagrama de Componentes y Diagrama Despliegue
-* **Componentes**
-<img width="698" height="987" alt="mermaid-diagram (6)" src="https://github.com/user-attachments/assets/5e32eeae-b499-4582-89c9-bdafdff3d819" />
-
-* **Despliegue**
-<img width="428" height="987" alt="mermaid-diagram (7)" src="https://github.com/user-attachments/assets/bb4b3745-91b5-48c3-a67e-966057b54c0d" />
+### 5.3 Diagrama de Componentes y Diagrama Despligue
 
 ---
 
@@ -147,9 +140,12 @@ El desarrollo actual representa aproximadamente el 50% del producto final (MVP C
 * **Repositorio de Código (GitHub):** [https://github.com/ecastanos23/GraphHired/tree/sprint1](https://github.com/ecastanos23/GraphHired/tree/sprint1) *(Rama del Sprint con el código funcional).*
 
 **Capturas de Pantalla (Evidencias):**
-* **[INSERTE AQUÍ: Captura de pantalla del Dashboard en Next.js mostrando la lista de candidatos]**
-* **[INSERTE AQUÍ: Captura de pantalla del formulario de registro o edición de un candidato]**
-* **[INSERTE AQUÍ: Captura de pantalla de la terminal o Swagger (http://localhost:8000/docs) demostrando los endpoints CRUD respondiendo correctamente]**
+<img width="2548" alt="image" src="https://github.com/user-attachments/assets/5ee4c263-ac47-45a8-aeb2-e3e02c3b673f" />
+<img width="2531" alt="image" src="https://github.com/user-attachments/assets/7fb5dd72-98fb-4149-891b-bef74beff533" />
+<img width="2493" alt="image" src="https://github.com/user-attachments/assets/1479f1d7-ea69-4242-9cc3-78d9f380bf83" />
+<img width="2519" alt="image" src="https://github.com/user-attachments/assets/be32c27d-58e4-4c80-b046-9f3f6a6772cb" />
+<img width="2528" alt="image" src="https://github.com/user-attachments/assets/152d49f7-ec9e-4fa1-84ea-5471e7c49073" />
+
 
 ---
 
