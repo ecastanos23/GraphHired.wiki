@@ -44,12 +44,32 @@
 
 ## SECCIÓN 3: EVALUACIÓN SPRINT ANTERIOR
 
-### 3.1 Métricas
-- Velocidad del equipo
-- Completitud de objetivos
+### Evaluación Sprint Anterior (Retrospectiva Sprint 1)
 
-### 3.2 Impedimentos identificados
-[Detalles]
+Al finalizar el Sprint 1, el equipo llevó a cabo la ceremonia de retrospectiva para analizar el rendimiento, los bloqueos técnicos y las oportunidades de optimización en el flujo de trabajo. 
+
+**Técnica Utilizada:** Se aplicó la técnica **Start / Stop / Continue (Empezar a, Dejar de, Continuar)**, la cual permite clasificar las acciones de manera pragmática y enfocada en la mejora continua de los procesos de ingeniería.
+
+#### 3.1. Inconvenientes Presentados durante el Sprint 1
+Durante la ejecución de este ciclo, el equipo enfrentó tres retos técnicos principales que afectaron la velocidad temporalmente:
+* **Sincronización de Volúmenes en Docker (Windows/WSL2):** El servidor de desarrollo de Next.js (Frontend) presentó caídas constantes por problemas de lectura de archivos (*Turbopack polling*) al ejecutarse dentro del contenedor.
+* **Incompatibilidad de Drivers de Base de Datos:** Se presentó un error 500 en el Backend debido a que SQLAlchemy estaba recibiendo parámetros de SQLite (`check_same_thread`) en una conexión configurada para PostgreSQL.
+* **Limitaciones de Proveedor de IA:** La integración inicial con OpenAI/LlamaIndex generó bloqueos por restricciones de la API Key, obligando a pivotar la arquitectura de embeddings hacia **Gemini** de forma reactiva.
+
+#### 3.2. Listado de Acciones de Mejora (Action Items)
+
+Con base en la técnica *Start/Stop/Continue*, se definieron las siguientes acciones para aplicar a partir del Sprint 2:
+
+**Start (Empezar a hacer - Nuevas prácticas para mitigar riesgos):**
+1. **Validación Estricta de Entorno:** Implementar validadores (ej. Pydantic Settings) que verifiquen la coherencia de las variables de entorno (`.env`) antes de levantar el contenedor, previniendo errores de conexión a la base de datos desde la fase de inicialización.
+2. **Technical Spikes previos a integraciones:** Asignar una tarea de investigación corta (*Spike*) para probar las APIs de terceros (límites, endpoints y llaves) mediante scripts aislados antes de integrarlas a la arquitectura limpia de FastAPI.
+
+**Stop (Dejar de hacer - Prácticas que generaron bloqueos):**
+3. **Dejar de mezclar dependencias en el entorno virtual local:** Evitar la instalación de paquetes experimentales (como se hizo con `llama-index-core`) directamente en el host. Toda prueba de nuevas librerías debe hacerse actualizando el `requirements.txt` y reconstruyendo la imagen de Docker para mantener el entorno inmaculado.
+
+**Continue (Continuar haciendo - Prácticas exitosas):**
+4. **Depuración Cruzada en Dailies:** Mantener el enfoque de las reuniones diarias en la resolución de bloqueos de infraestructura (ej. redes entre contenedores), lo cual fue clave para resolver el error de comunicación entre los puertos 3000 y 8000.
+5. **Ajustes de Infraestructura (Polling):** Continuar forzando la variable `WATCHPACK_POLLING=true` en el contenedor de Frontend para garantizar la estabilidad del *hot-reload* en las máquinas de desarrollo.
 
 ---
 
