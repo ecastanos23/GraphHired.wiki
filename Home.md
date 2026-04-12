@@ -25,6 +25,6 @@ Bienvenido a la Wiki oficial de **GraphHired**. Utiliza el siguiente menú para 
 
 ### [SECCIÓN 6. REFERENCIAS Y FUENTES](SECCIÓN-6.-REFERENCIAS-Y-FUENTES)
 
-### []
+### [ENTREGA 2: ARQUITECTURA DEL SISTEMA](ARQUITECTURA-DEL-SISTEMA)
 
 ---
