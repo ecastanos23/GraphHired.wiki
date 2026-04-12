@@ -12,80 +12,33 @@
 
 ## SECCIÓN 2: ASPECTOS GENERALES DE LA ENTREGA
 
-1. Introducción y Propósito
-El presente contenido define la estructura
-fundamental de GraphHired, una plataforma avanzada de vinculación
-laboral basada en Inteligencia Artificial. 
- 
-2. Marco Metodológico (SCRUM)
-El desarrollo se rige bajo el framework SCRUM,
-enfocándose en la entrega iterativa de valor:
+### 2.1. **Introducción y Propósito**
+   El presente contenido define la estructura fundamental de GraphHired, una plataforma avanzada de vinculación laboral basada en Inteligencia Artificial. 
 
- Gestión de
-     Backlog: Priorización de
-     features mediante T-shirt sizing y puntos de historia.
+### 2.2. **Marco Metodológico (SCRUM)**
+   El desarrollo se rige bajo el framework SCRUM, enfocándose en la entrega iterativa de valor:
+   * **Gestión de Backlog:** Priorización de features mediante T-shirt sizing y puntos de historia.
+   * **Definition of Done (DoD):** Criterios estrictos que incluyen cobertura de pruebas unitarias, revisión de código por pares y despliegue exitoso en contenedores.
+   * **Sprints:** Ciclos de desarrollo centrados en la evolución del MVP (Producto Mínimo Viable), desde la infraestructura básica hasta el motor de búsqueda semántica.
 
- Definition
-     of Done (DoD): Criterios
-     estrictos que incluyen cobertura de pruebas unitarias, revisión de código
-     por pares y despliegue exitoso en contenedores.
+### 2.3. **Vista Lógica (Diseño y Principios)**
+   Esta vista describe la organización funcional del sistema, basada en una arquitectura de microservicios desacoplados:
+   * **Frontend (Next.js):** Una interfaz reactiva diseñada para la visualización de métricas y gestión de perfiles de candidatos.
+   * **Backend (FastAPI):** El núcleo de procesamiento que gestiona la lógica de agentes de IA, utilizando LlamaIndex y la API de Gemini para la generación de embeddings.
+   * **Persistencia Semántica:** Uso de PostgreSQL con pgvector para almacenar vectores de 1536 dimensiones, permitiendo una búsqueda de talento basada en conceptos y no solo en palabras clave.
+   * **Principios de Diseño:** Se aplican patrones de Repositorio y Servicios para garantizar que la lógica de IA (embeddings) sea independiente de la lógica de persistencia.
 
- Sprints: Ciclos de desarrollo centrados en la
-     evolución del MVP (Producto Mínimo Viable), desde la infraestructura
-     básica hasta el motor de búsqueda semántica.
- 
-3. Vista Lógica (Diseño y Principios)
-Esta vista describe la organización funcional
-del sistema, basada en una arquitectura de microservicios desacoplados:
+### 2.4. **Vista Física (Distribución y Procesamiento)**
+   La arquitectura física se basa en una estrategia de Contenerización, garantizando la paridad entre los entornos de desarrollo y producción:
+   * **Ecosistema Docker:** Distribución del procesamiento en tres contenedores principales:
+     * **graphhired-frontend:** Ejecución del servidor Node.js.
+     * **graphhired-backend:** Procesamiento asíncrono de tareas de IA y lógica de API.
+     * **graphhired-db:** Servidor de base de datos relacional y vectorial.
+   * **Interconectividad:** Redes aisladas de Docker que permiten la comunicación interna entre servicios, exponiendo únicamente los puertos necesarios (3000 para UI y 8000 para API) hacia el host de Windows/Linux.
+   * **Optimización de I/O:** Uso de volúmenes aislados y técnicas de polling para mitigar la latencia entre sistemas de archivos cruzados (WSL2/Windows).
 
- Frontend
-     (Next.js): Una interfaz
-     reactiva diseñada para la visualización de métricas y gestión de perfiles
-     de candidatos.
-
- Backend
-     (FastAPI): El núcleo de
-     procesamiento que gestiona la lógica de agentes de IA, utilizando LlamaIndex
-     y la API de Gemini para la generación de embeddings.
-
- Persistencia
-     Semántica: Uso de PostgreSQL
-     con pgvector para almacenar vectores de 1536 dimensiones, permitiendo
-     una búsqueda de talento basada en conceptos y no solo en palabras clave.
-
- Principios
-     de Diseño: Se aplican
-     patrones de Repositorio y Servicios para garantizar que la lógica de IA
-     (embeddings) sea independiente de la lógica de persistencia.
- 
-4. Vista Física (Distribución y Procesamiento)
-La arquitectura física se basa en una
-estrategia de Contenerización, garantizando la paridad entre los
-entornos de desarrollo y producción:
-
- Ecosistema
-     Docker: Distribución del
-     procesamiento en tres contenedores principales:
-
- 
-  graphhired-frontend:
-      Ejecución del servidor Node.js.
-
-  graphhired-backend:
-      Procesamiento asíncrono de tareas de IA y lógica de API.
-
-  graphhired-db:
-      Servidor de base de datos relacional y vectorial.
-
- 
- Interconectividad: Redes aisladas de Docker que permiten la
-     comunicación interna entre servicios, exponiendo únicamente los puertos
-     necesarios (3000 para UI y 8000 para API) hacia el host de Windows/Linux.
-
- Optimización
-     de I/O: Uso de volúmenes
-     aislados y técnicas de polling para mitigar la latencia entre
-     sistemas de archivos cruzados (WSL2/Windows).
+### 2.5. **Vista de Casos de Uso**
+   El diagrama de casos de uso para GraphHired modela las interacciones principales entre los actores (Candidato, Reclutador, Sistema) y la plataforma.
 
 ---
 
