@@ -121,33 +121,35 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 
 ## SECCIÓN 5: ASPECTOS ESTRUCTURALES Y ARQUITECTÓNICOS
 
-### 5.1 Diagrama "titulo"
+### 5.1 Diagrama de Arquitectura
 <img width="2068"  alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/ee1b27ef-cddf-4b30-b16c-b634ce331374" />
 
 
 ### 5.2 Componentes Principales
+
 **Backend**
 
 El backend está desarrollado con FastAPI, proporcionando una API REST para la interacción con el sistema.
 
 Se estructura en los siguientes módulos:
 
-_agents/_
-Contiene los agentes inteligentes encargados de procesar la lógica del sistema:
-ProfileAgent: analiza CVs y extrae habilidades
-VacancyAgent: normaliza vacantes y genera embeddings
-ApplicationAgent: ejecuta postulaciones y calcula compatibilidad
-TrackingAgent: gestiona seguimiento y notificaciones
-_api/_
-Define los endpoints REST para:
-Gestión de candidatos
-Gestión de vacantes
-Aplicaciones
-Matching
-_orchestrator/_
-Implementa el flujo de ejecución mediante LangGraph, coordinando los agentes a través de un grafo de estados.
-_db/_
-Contiene los modelos de datos y scripts SQL para la base de datos.
+* _agents/_
+> Contiene los agentes inteligentes encargados de procesar la lógica del sistema:
+> ProfileAgent: analiza CVs y extrae habilidades
+> VacancyAgent: normaliza vacantes y genera embeddings
+> ApplicationAgent: ejecuta postulaciones y calcula compatibilidad
+> TrackingAgent: gestiona seguimiento y notificaciones
+* _api/_
+> Define los endpoints REST para:
+> Gestión de candidatos
+> Gestión de vacantes
+> Aplicaciones
+> Matching
+* _orchestrator/_
+> Implementa el flujo de ejecución mediante LangGraph, coordinando los agentes a través de un grafo de estados.
+* _db/_
+> Contiene los modelos de datos y scripts SQL para la base de datos.
+
 **Frontend**
 
 El frontend está desarrollado con Next.js y TailwindCSS.
