@@ -54,6 +54,48 @@
 ---
 
 ## SECCIÓN 4: PLANIFICACIÓN SPRINT ACTUAL
+### 1. Historias de Usuario Seleccionadas (Sprint 1)
+
+Para este primer Sprint, el objetivo principal es la validación técnica de la arquitectura (MVP Base), la habilitación de la persistencia semántica y el establecimiento de estándares de calidad. Las siguientes Historias de Usuario (HU) y Requisitos No Funcionales (HU NF) han sido extraídas directamente del backlog oficial y sincronizadas con los Issues cerrados en el repositorio de GitHub.
+
+| ID (Issue) | ID (HU) | Historia de Usuario | Story Points | Impacto Arquitectónico |
+| :--- | :--- | :--- | :--- | :--- |
+| **#2** | **HU 01** | **Captura de Expectativas Laborales:** Como candidato, quiero registrar mis expectativas laborales para configurar mi perfil en el onboarding. | 5 | Define el modelo de datos inicial (Esquema PostgreSQL). |
+| **#5** | **HU NF 01** | **Arquitectura Limpia y Capas:** Como desarrollador, quiero aplicar principios de arquitectura limpia para separar la lógica de negocio de la infraestructura. | 5 | Estructuración del backend en FastAPI (Patrón Repositorio y Servicios). |
+| **#7** | **HU 05** | **Scoring Semántico de Match:** Como reclutador, quiero un sistema que calcule el match semántico entre vacantes y perfiles usando IA. | 8 | Vista Lógica (Integración de Agentes, LangGraph y pgvector). |
+| **#9** | **HU NF 02** | **Gestión Segura de Secretos:** Como DevOps, quiero gestionar las variables de entorno de forma segura para proteger credenciales y APIs. | 3 | Atributo de Calidad: Seguridad (Configuración aislada de contenedores). |
+| **#21** | **HU NF 05** | **Sanitización de Entradas (Seguridad):** Como desarrollador, quiero sanitizar los datos de entrada para evitar vulnerabilidades. | 5 | Atributo de Calidad: Seguridad (Validación estricta en FastAPI/Pydantic). |
+| **#22** | **HU NF 06** | **Documentación API:** Como integrador, quiero tener la documentación de los endpoints accesible y estandarizada. | 3 | Atributo de Calidad: Mantenibilidad (Implementación de Swagger/OpenAPI). |
+| **#23** | **HU 16** | **Interfaz Responsiva (Mobile First):** Como usuario, quiero acceder a la plataforma desde cualquier dispositivo móvil con una experiencia fluida. | 5 | Capa de Presentación (Frontend Next.js y TailwindCSS). |
+
+---
+
+### 2. Evidencias de Ceremonias y Alineación
+
+El equipo ha mantenido una comunicación constante para mitigar riesgos técnicos y alinear el progreso con las expectativas del negocio.
+
+**A. Sprint Planning y Estimación (Planning Poker)**
+Durante la planificación del Sprint 1, se discutió la complejidad técnica de la arquitectura limpia y la implementación de IA (Scoring Semántico). Se utilizó la técnica de Planning Poker para estimar en Story Points.
+* **[INSERTE AQUÍ: Captura de pantalla de la herramienta de Planning Poker mostrando estimaciones de estos issues]**
+
+**B. Dailies / Weeklies del Equipo**
+Sincronizaciones periódicas para revisar el cumplimiento del Definition of Done (DoD), con un enfoque fuerte en los requisitos no funcionales (seguridad y arquitectura).
+* **[INSERTE AQUÍ: Captura de pantalla de la reunión del equipo o hilo de chat resolviendo tareas técnicas]**
+
+**C. Sincronización con PO y Líder Técnico (Monitor Asignado)**
+Validaciones sobre el modelo de agentes y las decisiones de Clean Architecture para asegurar que cumplen con las expectativas técnicas de la entrega.
+* **[INSERTE AQUÍ: Captura de pantalla del feedback recibido por el Monitor o Líder Técnico]**
+
+---
+
+### 3. Trazabilidad en GitHub Projects
+
+El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual refleja la finalización exitosa de las historias clave del Sprint 1, cerrando los Issues correspondientes a los módulos de Perfil, Matching y Experiencia.
+
+* **Enlace al Backlog de Issues Cerrados:** [https://github.com/ecastanos23/GraphHired/issues?q=is%3Aissue+state%3Aclosed](https://github.com/ecastanos23/GraphHired/issues?q=is%3Aissue+state%3Aclosed)
+
+**Estado del Tablero de Proyecto (Sprint 1 Completado):**
+<img width="2542" alt="image" src="https://github.com/user-attachments/assets/218d477d-d3f4-4404-bbfe-151bda912d35" />
 
 ---
 
@@ -63,105 +105,10 @@
 <img width="2068"  alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/ee1b27ef-cddf-4b30-b16c-b634ce331374" />
 
 
-### 5.2 Componentes Principales
-Backend
-
-El backend está desarrollado con FastAPI, proporcionando una API REST para la interacción con el sistema.
-
-Se estructura en los siguientes módulos:
-
-agents/
-Contiene los agentes inteligentes encargados de procesar la lógica del sistema:
-ProfileAgent: analiza CVs y extrae habilidades
-VacancyAgent: normaliza vacantes y genera embeddings
-ApplicationAgent: ejecuta postulaciones y calcula compatibilidad
-TrackingAgent: gestiona seguimiento y notificaciones
-api/
-Define los endpoints REST para:
-Gestión de candidatos
-Gestión de vacantes
-Aplicaciones
-Matching
-orchestrator/
-Implementa el flujo de ejecución mediante LangGraph, coordinando los agentes a través de un grafo de estados.
-db/
-Contiene los modelos de datos y scripts SQL para la base de datos.
-Frontend
-
-El frontend está desarrollado con Next.js y TailwindCSS.
-
-Funciones principales:
-
-Interfaz para registro de candidatos
-Visualización de vacantes
-Consulta de resultados de matching
-Interacción con la API mediante HTTP
-Base de Datos
-
-Se utiliza PostgreSQL con la extensión pgvector.
-
-Características principales:
-
-Almacenamiento estructurado de:
-candidatos
-CVs
-vacantes
-aplicaciones
-logs de agentes
-Uso de embeddings vectoriales:
-cv_embedding
-vacancy.embedding
-Soporte para búsqueda semántica mediante:
-operador <=> (distancia coseno)
-índice ivfflat para optimización
+### 5.2 texto
 
 
-### 5.3 Decisiones Arquitectónicas
-Uso de FastAPI
-
-Se selecciona FastAPI por su alto rendimiento, soporte nativo para asincronía y generación automática de documentación (Swagger), lo que facilita pruebas y desarrollo rápido de APIs.
-
-Arquitectura basada en agentes
-
-El sistema se diseña como un conjunto de agentes especializados para desacoplar responsabilidades:
-
-Permite escalabilidad funcional
-Facilita mantenimiento
-Mejora la extensibilidad del sistema
-Uso de LangGraph
-
-Se utiliza LangGraph para modelar el flujo del sistema como un grafo de estados:
-
-Permite orquestar múltiples agentes
-Facilita el control del flujo de ejecución
-Mejora la trazabilidad del procesamiento
-PostgreSQL + pgvector
-
-Se elige PostgreSQL por su robustez y soporte para datos estructurados, complementado con pgvector para capacidades de búsqueda semántica:
-
-Permite comparar candidatos y vacantes mediante embeddings
-Mejora la precisión del matching
-Integra datos relacionales y vectoriales en un solo sistema
-Separación por capas
-
-La arquitectura se divide en capas:
-
-API (interfaz externa)
-Lógica (agentes y servicios)
-Persistencia (base de datos)
-
-Esto permite:
-
-Escalabilidad
-Modularidad
-Facilidad de pruebas
-Uso de Docker (docker-compose)
-
-Se emplea Docker para:
-
-Estandarizar el entorno
-Facilitar despliegue
-Integrar servicios (backend + base de datos)
+### 5.3 texto
 
 
 ---
