@@ -133,12 +133,49 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 
 ## SECCIÓN 6: AVANCES EN FUNCIONALIDAD Y DEMOSTRACIÓN
 
-### 6.1 Features completadas
-- [Feature 1] ✅
-- [Feature 2] ✅
+### 6.1. Repositorio de Código y Evidencias de Funcionalidad
 
-### 6.2 Demostración
-[Video o GIF de funcionamiento]
+El desarrollo actual representa aproximadamente el 50% del producto final (MVP Core), habiendo consolidado la infraestructura, la base de datos vectorial y las operaciones base de gestión de perfiles e inteligencia artificial.
 
-### 6.3 Estado del producto
-[Funcionalidades actuales y próximos pasos]
+* **Repositorio de Código (GitHub):** [https://github.com/ecastanos23/GraphHired/tree/sprint1](https://github.com/ecastanos23/GraphHired/tree/sprint1) *(Rama del Sprint actual con el código funcional).*
+
+**Capturas de Pantalla (Evidencias):**
+* **[INSERTE AQUÍ: Captura de pantalla del Dashboard en Next.js mostrando la lista de candidatos]**
+* **[INSERTE AQUÍ: Captura de pantalla del formulario de registro o edición de un candidato]**
+* **[INSERTE AQUÍ: Captura de pantalla de la terminal o Swagger (http://localhost:8000/docs) demostrando los endpoints CRUD respondiendo correctamente]**
+
+---
+
+### 6.2. Justificación de la Implementación de la Arquitectura
+
+La arquitectura propuesta (**Client/Server** y **Clean Architecture / Layered**) se materializó aislando las responsabilidades a nivel físico y lógico:
+
+1.  **Aislamiento Físico (Client/Server):** Se implementó mediante Docker Compose. El **Frontend** (Next.js) corre en su propio contenedor exponiendo el puerto 3000, actuando exclusivamente como capa de presentación. El **Backend** (FastAPI) corre en el puerto 8000, manejando el procesamiento intensivo y la comunicación con la API de Gemini para la generación de vectores, garantizando que una alta carga en la IA no degrade la experiencia de usuario.
+2.  **Arquitectura Limpia (Layered - Backend):** Dentro del backend, el código no está acoplado. La capa de `api/routes` solo recibe peticiones HTTP; la capa `services/` maneja la lógica de negocio (ej. `embedding_service.py` se comunica con Google Gemini); y la capa `models` y `core` se encarga exclusivamente de la persistencia en PostgreSQL con la extensión `pgvector`. Esto nos permitió pivotar de OpenAI a Gemini sin tener que reescribir los endpoints ni las consultas a base de datos.
+
+---
+
+### 6.3. Árbol de Directorios del Proyecto
+
+La estructura de carpetas refleja directamente el estilo arquitectónico de microservicios y separación de capas:
+
+```text
+GraphHired/
+├── docker-compose.yml           # Orquestación de infraestructura (Vista Física)
+├── frontend/                    # Capa de Presentación (Client)
+│   ├── src/
+│   │   ├── app/                 # Rutas de Next.js (Dashboard, Formularios)
+│   │   ├── components/          # Componentes de UI reutilizables (TailwindCSS)
+│   │   └── lib/                 # Clientes HTTP para consumir la API
+│   ├── package.json             
+│   └── Dockerfile               
+└── backend/                     # Capa de Lógica y Datos (Server)
+    ├── app/
+    │   ├── api/                 # Capa de Presentación del API
+    │   │   └── routes/          # Endpoints (ej. candidates.py)
+    │   ├── core/                # Configuración global y conexión a DB (database.py)
+    │   ├── models/              # Modelos de SQLAlchemy (entities.py)
+    │   └── services/            # Lógica de negocio e IA (embedding_service.py)
+    ├── requirements.txt         
+    ├── main.py                  # Punto de entrada de FastAPI
+    └── Dockerfile
