@@ -68,7 +68,8 @@
 ## SECCIÓN 5: ASPECTOS ESTRUCTURALES Y ARQUITECTÓNICOS
 
 ### 5.1 Diagrama de arquitectura
-[Insertar diagrama]
+<img width="2068" height="1045" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/ee1b27ef-cddf-4b30-b16c-b634ce331374" />
+
 
 ### 5.2 Componentes principales
 - Backend: [Detalles]
