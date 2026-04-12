@@ -122,7 +122,6 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 ## SECCIÓN 5: ASPECTOS ESTRUCTURALES Y ARQUITECTÓNICOS
 
 ### 5.1 Diagrama de Clases de Diseño
-<img width="1037" height="1146" alt="mermaid-diagram (4)" src="https://github.com/user-attachments/assets/cb4a2d37-d69e-4584-a239-6276f80d67cc" />
 
 
 ### 5.2 Diagrama de Entidad - Relación
@@ -138,7 +137,7 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 
 El desarrollo actual representa aproximadamente el 50% del producto final (MVP Core), habiendo consolidado la infraestructura, la base de datos vectorial y las operaciones base de gestión de perfiles e inteligencia artificial.
 
-* **Repositorio de Código (GitHub):** [https://github.com/ecastanos23/GraphHired/tree/sprint1](https://github.com/ecastanos23/GraphHired/tree/sprint1) *(Rama del Sprint actual con el código funcional).*
+* **Repositorio de Código (GitHub):** [https://github.com/ecastanos23/GraphHired/tree/sprint1](https://github.com/ecastanos23/GraphHired/tree/sprint1) *(Rama del Sprint con el código funcional).*
 
 **Capturas de Pantalla (Evidencias):**
 * **[INSERTE AQUÍ: Captura de pantalla del Dashboard en Next.js mostrando la lista de candidatos]**
