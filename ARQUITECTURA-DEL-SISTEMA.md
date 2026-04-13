@@ -197,7 +197,7 @@ El usuario inicia en la pantalla principal de GraphHired, donde identifica la pr
   <img src="https://github.com/user-attachments/assets/2ed5b7ec-af08-4f70-876e-bb3b44523f66" alt="image" width="900">
 </p>
 
-## 6.2. Registro del perfil y carga de hoja de vida
+## Registro del perfil y carga de hoja de vida
 
 Luego, el usuario accede al formulario de registro, donde diligencia la información básica del perfil, como nombre, correo, contenido del CV, ubicación, modalidad y aspiración salarial.
 
@@ -207,7 +207,7 @@ Luego, el usuario accede al formulario de registro, donde diligencia la informac
 
 Este paso permite al sistema recopilar la información necesaria para construir el perfil del candidato y usarla en el proceso de recomendación.
 
-## 6.3. Validación de campos
+## Validación de campos
 
 Si el usuario intenta enviar el formulario sin completar los campos requeridos, la interfaz muestra mensajes de validación indicando qué información debe corregirse o completarse.
 
@@ -217,7 +217,7 @@ Si el usuario intenta enviar el formulario sin completar los campos requeridos, 
 
 Esto asegura que el sistema reciba información mínima y consistente antes de continuar.
 
-## 6.4. Confirmación del registro
+## Confirmación del registro
 
 Cuando el formulario se envía correctamente, el sistema confirma que el perfil fue registrado de forma exitosa.
 
@@ -225,7 +225,7 @@ Cuando el formulario se envía correctamente, el sistema confirma que el perfil 
   <img src="https://github.com/user-attachments/assets/162b5b98-991d-4032-b05c-b48b58065210" alt="image" width="460">
 </p>
 
-## 6.5. Acceso al dashboard
+## Acceso al dashboard
 
 Después del registro, el usuario accede al dashboard, donde puede consultar la información del candidato y los resultados generados por el sistema.
 
@@ -235,7 +235,7 @@ Después del registro, el usuario accede al dashboard, donde puede consultar la 
 
 En esta vista se centraliza la interacción con las vacantes recomendadas y las acciones disponibles.
 
-## 6.6. Visualización de vacantes recomendadas
+## Visualización de vacantes recomendadas
 
 Una vez seleccionado el perfil, el sistema muestra una lista de vacantes recomendadas. Cada vacante se presenta en una tarjeta con información relevante como cargo, empresa, modalidad, salario y porcentaje de coincidencia.
 
@@ -245,7 +245,7 @@ Una vez seleccionado el perfil, el sistema muestra una lista de vacantes recomen
 
 Este componente permite al usuario comparar oportunidades y priorizar las que mejor se ajustan a su perfil.
 
-## 6.7. Visualización del porcentaje de coincidencia
+## Visualización del porcentaje de coincidencia
 
 Cada vacante incluye un porcentaje de *match*, el cual indica el nivel de compatibilidad entre el perfil del candidato y los requisitos del cargo.
 
@@ -255,7 +255,7 @@ Cada vacante incluye un porcentaje de *match*, el cual indica el nivel de compat
 
 Este valor ayuda al usuario a interpretar mejor las recomendaciones entregadas por el sistema.
 
-## 6.8. Simulación de postulación
+## Simulación de postulación
 
 Cuando el usuario identifica una vacante de interés, puede realizar la acción de postularse mediante el botón correspondiente. El sistema registra la operación y muestra una confirmación visual.
 
@@ -265,7 +265,7 @@ Cuando el usuario identifica una vacante de interés, puede realizar la acción 
 
 Con este paso se evidencia que la solución no solo recomienda vacantes, sino que también permite ejecutar una acción concreta dentro del flujo del MVP.
 
-## 6.9. Prueba de concepto técnica
+## Prueba de concepto técnica
 
 Adicionalmente, la solución incluye una prueba de concepto técnica que permite evidenciar la integración entre frontend, backend y persistencia de datos.
 
@@ -278,7 +278,7 @@ Adicionalmente, la solución incluye una prueba de concepto técnica que permite
 
 Esta funcionalidad sirve como soporte adicional para demostrar el funcionamiento integral de la arquitectura implementada.
 
-## 6.10. Resumen del flujo
+## Resumen del flujo
 
 En términos generales, el usuario sigue este recorrido:
 
