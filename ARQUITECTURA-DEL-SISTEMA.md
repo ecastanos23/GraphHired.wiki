@@ -339,6 +339,7 @@ En esta segunda entrega se logró consolidar una propuesta funcional y técnicam
 Asimismo, la entrega permitió validar que la solución no se limita a una propuesta conceptual, sino que ya cuenta con una base implementada capaz de soportar flujos reales de interacción, como el registro del perfil, la captura de información del candidato, la visualización de vacantes recomendadas y la simulación de postulación. Esto demuestra que el proyecto avanza de manera alineada con los objetivos del reto, combinando criterios de arquitectura, organización del código, interfaz y trazabilidad funcional.
 
 Finalmente, esta entrega también deja una base sólida para las siguientes iteraciones, ya que permitió identificar mejoras, ajustar la documentación a lo realmente implementado y fortalecer la coherencia entre diseño, desarrollo y evidencia visual del sistema. En conjunto, los resultados obtenidos reflejan un progreso significativo del equipo y una evolución clara hacia un MVP más robusto, entendible y demostrable.
+
 ---
 
 ### 8.0 REFERENCIAS Y FUENTES
