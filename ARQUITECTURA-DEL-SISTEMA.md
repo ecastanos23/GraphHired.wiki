@@ -96,15 +96,15 @@ El equipo ha mantenido una comunicación constante para mitigar riesgos técnico
 
 **A. Sprint Planning y Estimación (Planning Poker)**
 Durante la planificación del Sprint 1, se discutió la complejidad técnica de la arquitectura limpia y la implementación de IA (Scoring Semántico). Se utilizó la técnica de Planning Poker para estimar en Story Points.
-* **[INSERTE AQUÍ: Captura de pantalla de la herramienta de Planning Poker mostrando estimaciones de estos issues]**
+* **[Captura de pantalla de la herramienta de Planning Poker mostrando estimaciones de estos issues]**
 
 **B. Dailies / Weeklies del Equipo**
 Sincronizaciones periódicas para revisar el cumplimiento del Definition of Done (DoD), con un enfoque fuerte en los requisitos no funcionales (seguridad y arquitectura).
-* **[INSERTE AQUÍ: Captura de pantalla de la reunión del equipo o hilo de chat resolviendo tareas técnicas]**
+* **[Captura de pantalla de la reunión del equipo o hilo de chat resolviendo tareas técnicas]**
 
 **C. Sincronización con PO y Líder Técnico (Monitor Asignado)**
 Validaciones sobre el modelo de agentes y las decisiones de Clean Architecture para asegurar que cumplen con las expectativas técnicas de la entrega.
-* **[INSERTE AQUÍ: Captura de pantalla del feedback recibido por el Monitor o Líder Técnico]**
+* **[Captura de pantalla del feedback recibido por el Monitor o Líder Técnico]**
 
 ---
 
