@@ -123,11 +123,15 @@ El progreso del Sprint se gestiona íntegramente en GitHub. El estado actual ref
 
 ### 5.1 Diagrama de Clases de Diseño
 
+<img width="1037" alt="image" src="https://github.com/user-attachments/assets/997b9c74-936e-44c1-b8d6-84424f4e81c7" />
 
 ### 5.2 Diagrama de Entidad - Relación
 
+<img width="908" alt="image" src="https://github.com/user-attachments/assets/fb92ef6e-c735-4828-b43e-8bc7b53beac3" />
 
 ### 5.3 Diagrama de Componentes y Diagrama Despligue
+<img width="698" alt="image" src="https://github.com/user-attachments/assets/2df03ad2-7299-4364-b824-e1c0cd847554" />
+<img width="428" alt="image" src="https://github.com/user-attachments/assets/1fad8b62-7112-4de7-9333-283a8acf5472" />
 
 ### 5.4 Estilos Arquitectónicos Usados 
 
