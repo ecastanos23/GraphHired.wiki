@@ -6,7 +6,9 @@ Esta sección muestra, paso a paso, cómo un usuario interactúa con **GraphHire
 
 El usuario inicia en la pantalla principal de GraphHired, donde identifica la propuesta de valor del sistema y las opciones principales para comenzar el flujo de uso.
 
-<img width="1600" height="757" alt="image" src="https://github.com/user-attachments/assets/d34f64f2-09d6-4be9-8d0c-6a3609466b86" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d34f64f2-09d6-4be9-8d0c-6a3609466b86" alt="image" width="900">
+</p>
 <img width="1341" height="734" alt="image" src="https://github.com/user-attachments/assets/2ed5b7ec-af08-4f70-876e-bb3b44523f66" />
 
 ## 6.2. Registro del perfil y carga de hoja de vida
