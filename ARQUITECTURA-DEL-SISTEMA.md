@@ -332,7 +332,16 @@ GraphHired/
 
 ---
 
-### 7.0 REFERENCIAS Y FUENTES
+### 8.0 Conclusión
+
+En esta segunda entrega se logró consolidar una propuesta funcional y técnicamente coherente para **GraphHired**, integrando avances tanto en la definición arquitectónica como en la implementación inicial del sistema. A lo largo del desarrollo se aterrizó la idea del proyecto en una solución más concreta, evidenciando la relación entre la estructura técnica elegida, los componentes desarrollados y la experiencia de usuario planteada en la demo.
+
+Asimismo, la entrega permitió validar que la solución no se limita a una propuesta conceptual, sino que ya cuenta con una base implementada capaz de soportar flujos reales de interacción, como el registro del perfil, la captura de información del candidato, la visualización de vacantes recomendadas y la simulación de postulación. Esto demuestra que el proyecto avanza de manera alineada con los objetivos del reto, combinando criterios de arquitectura, organización del código, interfaz y trazabilidad funcional.
+
+Finalmente, esta entrega también deja una base sólida para las siguientes iteraciones, ya que permitió identificar mejoras, ajustar la documentación a lo realmente implementado y fortalecer la coherencia entre diseño, desarrollo y evidencia visual del sistema. En conjunto, los resultados obtenidos reflejan un progreso significativo del equipo y una evolución clara hacia un MVP más robusto, entendible y demostrable.
+---
+
+### 8.0 REFERENCIAS Y FUENTES
 
 ### Documentación Oficial
 * **FastAPI Framework:** Referencias oficiales sobre manejo de rutas asíncronas y validación de información.
