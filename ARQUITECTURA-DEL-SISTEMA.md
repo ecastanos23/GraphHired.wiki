@@ -329,4 +329,44 @@ GraphHired/
     ├── main.py                  # Punto de entrada de FastAPI
     └── Dockerfile
 
+---
+
 ### 6.3. REFERENCIAS Y FUENTES
+### Documentación Oficial
+* **FastAPI Framework:** Referencias oficiales sobre manejo de rutas asíncronas y validación de información.
+* **LangGraph & LangChain:** Documentación orientada a la orquestación de agentes y al manejo de estados persistentes.
+* **Docker Docs:** Guías y recomendaciones para la contenedorización de aplicaciones compuestas por varios servicios.
+* **Next.js & Tailwind CSS:** Documentación sobre renderizado del lado del servidor y construcción de interfaces responsivas.
+
+### Seguridad y Estándares
+* **OWASP Top 10:** Referente utilizado para la sanitización de entradas y la mitigación de riesgos de inyección en APIs.
+
+---
+
+## Declaración de Uso de IA Generativa
+
+En concordancia con las políticas del curso, se declara que se utilizaron herramientas de Inteligencia Artificial como apoyo en tareas de soporte técnico, diseño y documentación.
+
+### A. Casos de Uso y Aplicación
+
+La Inteligencia Artificial fue empleada en GraphHired para apoyar la solución de cuellos de botella concretos relacionados con el procesamiento de información y la toma de decisiones. Los principales casos de uso fueron los siguientes:
+
+1. **Extracción semántica de perfiles (NLP):** Procesamiento de hojas de vida no estructuradas para detectar y normalizar entidades relevantes, como habilidades, años de experiencia y roles. Esto reduce la dependencia de formularios extensos.
+2. **Orquestación de flujos (LangGraph):** Definición de un grafo de estados en el cual los agentes determinan de manera autónoma si un perfil está completo, decidiendo si puede aprobarse o si es necesario inferir información faltante (por ejemplo, asignar la etiqueta `Developer` al detectar “Python”).
+3. **Búsqueda y matching vectorial (pgvector):** Generación de *embeddings* a partir de perfiles y requisitos de vacantes para medir la similitud semántica entre ambos, superando la búsqueda basada únicamente en palabras clave.
+4. **Explicabilidad (generación de texto):** Producción de justificaciones en lenguaje natural que permiten explicarle al candidato por qué su porcentaje de *match* con una vacante es alto o bajo, aportando transparencia al proceso.
+
+### B. Prompts ejemplificados (muestra de interacción)
+Durante el desarrollo del proyecto se utilizaron prompts estructurados como los siguientes:
+
+> "Actúa como un Arquitecto de Software y genera un archivo `docker-compose` para un proyecto con FastAPI y PostgreSQL que incluya la extensión pgvector."
+
+> "Explícame la diferencia entre 3 plataformas de empleo actuales que usen IA para matching y por qué GraphHired sería una propuesta innovadora frente a ellas."
+
+> "Optimiza este prompt de sistema para que el Agente de Perfil consuma menos tokens sin perder precisión en la extracción de habilidades."
+
+### C. Criterios de ingeniería y sostenibilidad apoyados por IA
+La IA también sirvió de apoyo para identificar decisiones técnicas relevantes en términos de sostenibilidad:
+
+* **Eficiencia energética:** Ajuste y optimización de prompts para disminuir el procesamiento requerido en servidores de modelos de lenguaje.
+* **Mantenibilidad:** Sugerencia de una aproximación basada en Clean Architecture para separar la lógica de los agentes de la interfaz de usuario.
