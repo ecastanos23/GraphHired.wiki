@@ -316,8 +316,8 @@ GraphHired/
 │   │   ├── app/                 # Rutas de Next.js (Dashboard, Formularios)
 │   │   ├── components/          # Componentes de UI reutilizables (TailwindCSS)
 │   │   └── lib/                 # Clientes HTTP para consumir la API
-│   ├── package.json             
-│   └── Dockerfile               
+│   ├── package.json
+│   └── Dockerfile
 └── backend/                     # Capa de Lógica y Datos (Server)
     ├── app/
     │   ├── api/                 # Capa de Presentación del API
@@ -325,13 +325,15 @@ GraphHired/
     │   ├── core/                # Configuración global y conexión a DB (database.py)
     │   ├── models/              # Modelos de SQLAlchemy (entities.py)
     │   └── services/            # Lógica de negocio e IA (embedding_service.py)
-    ├── requirements.txt         
+    ├── requirements.txt
     ├── main.py                  # Punto de entrada de FastAPI
     └── Dockerfile
+```
 
 ---
 
-### 6.3. REFERENCIAS Y FUENTES
+### 7.0 REFERENCIAS Y FUENTES
+
 ### Documentación Oficial
 * **FastAPI Framework:** Referencias oficiales sobre manejo de rutas asíncronas y validación de información.
 * **LangGraph & LangChain:** Documentación orientada a la orquestación de agentes y al manejo de estados persistentes.
@@ -357,6 +359,7 @@ La Inteligencia Artificial fue empleada en GraphHired para apoyar la solución d
 4. **Explicabilidad (generación de texto):** Producción de justificaciones en lenguaje natural que permiten explicarle al candidato por qué su porcentaje de *match* con una vacante es alto o bajo, aportando transparencia al proceso.
 
 ### B. Prompts ejemplificados (muestra de interacción)
+
 Durante el desarrollo del proyecto se utilizaron prompts estructurados como los siguientes:
 
 > "Actúa como un Arquitecto de Software y genera un archivo `docker-compose` para un proyecto con FastAPI y PostgreSQL que incluya la extensión pgvector."
@@ -366,6 +369,7 @@ Durante el desarrollo del proyecto se utilizaron prompts estructurados como los 
 > "Optimiza este prompt de sistema para que el Agente de Perfil consuma menos tokens sin perder precisión en la extracción de habilidades."
 
 ### C. Criterios de ingeniería y sostenibilidad apoyados por IA
+
 La IA también sirvió de apoyo para identificar decisiones técnicas relevantes en términos de sostenibilidad:
 
 * **Eficiencia energética:** Ajuste y optimización de prompts para disminuir el procesamiento requerido en servidores de modelos de lenguaje.
