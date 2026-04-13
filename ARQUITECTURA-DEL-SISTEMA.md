@@ -328,3 +328,5 @@ GraphHired/
     ├── requirements.txt         
     ├── main.py                  # Punto de entrada de FastAPI
     └── Dockerfile
+
+### 6.3. REFERENCIAS Y FUENTES
