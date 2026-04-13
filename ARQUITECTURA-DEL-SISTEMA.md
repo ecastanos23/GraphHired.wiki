@@ -3,10 +3,32 @@
 ## SECCIÓN 1: CONO DE LA INCERTIDUMBRE
 
 ### 1.1 Template Historias de Usuario
-[Información de las historias de usuario]
+
+<img width="1381" height="759" alt="image" src="https://github.com/user-attachments/assets/6f45eb00-563e-43be-aa79-40c72af957b9" />
+<img width="1814" height="695" alt="image" src="https://github.com/user-attachments/assets/a0d04d3a-c091-4089-a23d-c018f5bc5732" />
+
 
 ### 1.2 Cono de la Incertidumbre
-[Análisis del cono de incertidumbre]
+
+<img width="1428" height="721" alt="image" src="https://github.com/user-attachments/assets/28371793-c2cf-4bda-b2d0-41ce17d4fd34" />
+
+#### **Análisis del Cono de Incertidumbre**
+
+El presente gráfico representa la variabilidad del esfuerzo necesario para completar los **34 Story Points (SP)** definidos en el backlog, considerando una velocidad de **5 SP/Sprint** y los riesgos técnicos inherentes al stack tecnológico (FastAPI, LangGraph y pgvector).
+
+**1. Proyección de Escenarios (Sprints)**
+El modelo matemático proyecta tres posibles fechas de finalización:
+* **Escenario Optimista (10 Sprints):** Finalización temprana si la integración de la IA no presenta bloqueos técnicos mayores.
+* **Escenario Probable (11 Sprints):** Fecha objetivo realista basada en el ritmo de desarrollo estimado del equipo.
+* **Escenario Pesimista (12 Sprints):** Margen de maniobra ante la complejidad técnica de la **HU 05 (Scoring Semántico)**.
+
+**2. Puntos Clave del Análisis**
+* **Inversión en Arquitectura:** Los primeros **2 Sprints (Technical Items)** muestran un avance plano en la entrega de puntos. Esto refleja el tiempo dedicado a la configuración sólida de infraestructura, lo cual mitiga el riesgo de deuda técnica y errores estructurales en etapas avanzadas.
+* **Gestión de la Incertidumbre:** Existe una varianza de **2 Sprints (aprox. 18%)** entre el mejor y el peor caso. Esta brecha está concentrada en el motor de match semántico, identificado como el componente de mayor incertidumbre del MVP.
+* **Convergencia:** Se proyecta que, una vez superada la fase de integración de los agentes de IA, las líneas del cono converjan hacia el escenario probable, eliminando la desviación actual.
+
+**3. Conclusión de Viabilidad**
+El proyecto es **viable** dentro de los plazos establecidos. La visibilidad de estos tres escenarios permite gestionar las expectativas de los *stakeholders* y asegura que el equipo cuenta con un margen de riesgo controlado para las funcionalidades más complejas de la arquitectura.
 
 ---
 
