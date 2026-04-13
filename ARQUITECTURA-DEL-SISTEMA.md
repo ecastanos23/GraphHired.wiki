@@ -4,7 +4,13 @@
 
 ### 1.1 Template Historias de Usuario
 
+
+#### **Features**
+
 <img width="1381" height="759" alt="image" src="https://github.com/user-attachments/assets/6f45eb00-563e-43be-aa79-40c72af957b9" />
+
+#### **Features Analysis**
+
 <img width="1814" height="695" alt="image" src="https://github.com/user-attachments/assets/a0d04d3a-c091-4089-a23d-c018f5bc5732" />
 
 
