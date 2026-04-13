@@ -20,7 +20,9 @@
 
 ### 1.2 Cono de la Incertidumbre
 
-<img width="1428" height="721" alt="image" src="https://github.com/user-attachments/assets/28371793-c2cf-4bda-b2d0-41ce17d4fd34" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/28371793-c2cf-4bda-b2d0-41ce17d4fd34" alt="image" width="900">
+</p>
 
 #### **Análisis del Cono de Incertidumbre**
 
