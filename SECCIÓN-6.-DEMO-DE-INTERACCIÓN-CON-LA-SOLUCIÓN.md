@@ -6,13 +6,14 @@ Esta sección muestra, paso a paso, cómo un usuario interactúa con **GraphHire
 
 El usuario inicia en la pantalla principal de GraphHired, donde identifica la propuesta de valor del sistema y las opciones principales para comenzar el flujo de uso.
 
-**{captura: pantalla principal de GraphHired, mostrando el inicio de la plataforma y las opciones principales de navegación.}**
+<img width="1600" height="757" alt="image" src="https://github.com/user-attachments/assets/d34f64f2-09d6-4be9-8d0c-6a3609466b86" />
+<img width="1341" height="734" alt="image" src="https://github.com/user-attachments/assets/2ed5b7ec-af08-4f70-876e-bb3b44523f66" />
 
 ## 6.2. Registro del perfil y carga de hoja de vida
 
 Luego, el usuario accede al formulario de registro, donde diligencia la información básica del perfil, como nombre, correo, contenido del CV, ubicación, modalidad y aspiración salarial.
 
-**{captura: formulario de registro o carga de CV con los campos principales visibles.}**
+<img width="1600" height="755" alt="image" src="https://github.com/user-attachments/assets/98cd97cd-fb72-4b5e-a97c-25350ed71d6c" />
 
 Este paso permite al sistema recopilar la información necesaria para construir el perfil del candidato y usarla en el proceso de recomendación.
 
@@ -20,7 +21,7 @@ Este paso permite al sistema recopilar la información necesaria para construir 
 
 Si el usuario intenta enviar el formulario sin completar los campos requeridos, la interfaz muestra mensajes de validación indicando qué información debe corregirse o completarse.
 
-**{captura: formulario con validaciones activas o mensajes de error en campos obligatorios.}**
+<img width="522" height="645" alt="image" src="https://github.com/user-attachments/assets/a7f59c27-2185-4ba5-bbcf-dd171c5c7a47" />
 
 Esto asegura que el sistema reciba información mínima y consistente antes de continuar.
 
@@ -28,13 +29,13 @@ Esto asegura que el sistema reciba información mínima y consistente antes de c
 
 Cuando el formulario se envía correctamente, el sistema confirma que el perfil fue registrado de forma exitosa.
 
-**{captura: mensaje de confirmación de registro exitoso o carga correcta del perfil.}**
+<img width="582" height="806" alt="image" src="https://github.com/user-attachments/assets/162b5b98-991d-4032-b05c-b48b58065210" />
 
 ## 6.5. Acceso al dashboard
 
 Después del registro, el usuario accede al dashboard, donde puede consultar la información del candidato y los resultados generados por el sistema.
 
-**{captura: dashboard principal con el selector de candidato o panel de resultados.}**
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/688e0c5d-d6ff-4689-8f9a-26f9143ee773" />
 
 En esta vista se centraliza la interacción con las vacantes recomendadas y las acciones disponibles.
 
@@ -42,7 +43,7 @@ En esta vista se centraliza la interacción con las vacantes recomendadas y las 
 
 Una vez seleccionado el perfil, el sistema muestra una lista de vacantes recomendadas. Cada vacante se presenta en una tarjeta con información relevante como cargo, empresa, modalidad, salario y porcentaje de coincidencia.
 
-**{captura: lista de vacantes recomendadas en forma de tarjetas dentro del dashboard.}**
+<img width="1919" height="912" alt="image" src="https://github.com/user-attachments/assets/2b7c0ea1-669a-41ca-967a-d6aa8bf22b00" />
 
 Este componente permite al usuario comparar oportunidades y priorizar las que mejor se ajustan a su perfil.
 
@@ -50,7 +51,7 @@ Este componente permite al usuario comparar oportunidades y priorizar las que me
 
 Cada vacante incluye un porcentaje de *match*, el cual indica el nivel de compatibilidad entre el perfil del candidato y los requisitos del cargo.
 
-**{captura: detalle de una vacante donde se observe claramente el porcentaje de coincidencia.}**
+<img width="432" height="399" alt="image" src="https://github.com/user-attachments/assets/b11de57d-42ad-4c26-841d-537deb3d7dd3" />
 
 Este valor ayuda al usuario a interpretar mejor las recomendaciones entregadas por el sistema.
 
@@ -58,9 +59,7 @@ Este valor ayuda al usuario a interpretar mejor las recomendaciones entregadas p
 
 Cuando el usuario identifica una vacante de interés, puede realizar la acción de postularse mediante el botón correspondiente. El sistema registra la operación y muestra una confirmación visual.
 
-**{captura: tarjeta de vacante con el botón de postulación visible.}**
-
-**{captura: mensaje o notificación de postulación exitosa.}**
+<img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/c46b0c5c-5491-4068-abdf-69447df99c61" />
 
 Con este paso se evidencia que la solución no solo recomienda vacantes, sino que también permite ejecutar una acción concreta dentro del flujo del MVP.
 
@@ -68,7 +67,8 @@ Con este paso se evidencia que la solución no solo recomienda vacantes, sino qu
 
 Adicionalmente, la solución incluye una prueba de concepto técnica que permite evidenciar la integración entre frontend, backend y persistencia de datos.
 
-**{captura: vista de la prueba de concepto técnica con formulario y resultados o logs.}**
+<img width="1600" height="751" alt="image" src="https://github.com/user-attachments/assets/4d3fbbfd-f140-4fef-a8c9-38cf91f54f3f" />
+<img width="594" height="600" alt="image" src="https://github.com/user-attachments/assets/ce0d36aa-ad46-4041-84dc-0d30fe1820ba" />
 
 Esta funcionalidad sirve como soporte adicional para demostrar el funcionamiento integral de la arquitectura implementada.
 
