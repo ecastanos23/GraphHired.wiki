@@ -128,8 +128,6 @@ Para este Sprint, el objetivo principal es la validación técnica de la arquite
 
 El equipo ha mantenido una comunicación constante para mitigar riesgos técnicos y alinear el progreso con las expectativas del negocio.
 
-*
-
 ** Dailies / Weeklies del Equipo / Sincronización con PO y Líder Técnico (Monitor Asignado)**
 Sincronizaciones periódicas para revisar el cumplimiento del Definition of Done (DoD), con un enfoque fuerte en los requisitos no funcionales (seguridad y arquitectura).
 <img width="2559" alt="image" src="https://github.com/user-attachments/assets/6c369942-8d0a-4060-bede-1e90041e444d" />
