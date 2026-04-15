@@ -128,17 +128,11 @@ Para este Sprint, el objetivo principal es la validación técnica de la arquite
 
 El equipo ha mantenido una comunicación constante para mitigar riesgos técnicos y alinear el progreso con las expectativas del negocio.
 
-**A. Sprint Planning y Estimación (Planning Poker)**
-Durante la planificación del Sprint 1, se discutió la complejidad técnica de la arquitectura limpia y la implementación de IA (Scoring Semántico). Se utilizó la técnica de Planning Poker para estimar en Story Points.
-* **[Captura de pantalla de la herramienta de Planning Poker mostrando estimaciones de estos issues]**
+*
 
-**B. Dailies / Weeklies del Equipo**
+** Dailies / Weeklies del Equipo / Sincronización con PO y Líder Técnico (Monitor Asignado)**
 Sincronizaciones periódicas para revisar el cumplimiento del Definition of Done (DoD), con un enfoque fuerte en los requisitos no funcionales (seguridad y arquitectura).
-* **[Captura de pantalla de la reunión del equipo o hilo de chat resolviendo tareas técnicas]**
-
-**C. Sincronización con PO y Líder Técnico (Monitor Asignado)**
-Validaciones sobre el modelo de agentes y las decisiones de Clean Architecture para asegurar que cumplen con las expectativas técnicas de la entrega.
-* **[Captura de pantalla del feedback recibido por el Monitor o Líder Técnico]**
+<img width="2559" alt="image" src="https://github.com/user-attachments/assets/6c369942-8d0a-4060-bede-1e90041e444d" />
 
 ---
 
