@@ -327,7 +327,7 @@ GraphHired/
 
 ---
 
-## SECCIÓN 5: PRINCIPIOS DE DISENO
+## SECCIÓN 5: PRINCIPIOS DE DISEÑO
 
 ### 5.1 Principios SOLID
 
@@ -364,7 +364,7 @@ GraphHired/
 
 ---
 
-## SECCION 6: PATRONES DE DISENO
+## SECCIÓN 6: PATRONES DE DISEÑO
 
 ### Patron 1: Repository
 
@@ -453,7 +453,7 @@ GraphHired/
 
 ---
 
-## SECCION 7: FUNCIONALIDAD Y DEMOSTRACION
+## SECCIÓN 7: FUNCIONALIDAD Y DEMOSTRACIÓN
 
 ### Repositorio y ejecucion
 
@@ -517,7 +517,7 @@ Servicios esperados:
 | Seguimiento y citas | Formulario de fecha/hora crea entrevista y boton de Google Calendar. | Inserta en `appointments` y actualiza estado a `entrevista`. |
 | Trazabilidad agentica | Timeline del dashboard muestra decisiones de agentes. | Lee `agent_events` filtrados por candidato. |
 
-### Demostracion de acceso a datos
+### Demostración de acceso a datos
 
 - **Lista proveniente de base de datos:** el dashboard lista candidatos, vacantes recomendadas, postulaciones, citas y eventos de agentes.
 - **Formulario que inserta datos:** registro de usuario/candidato desde `/register`.
@@ -539,9 +539,9 @@ https://calendar.google.com/calendar/render?action=TEMPLATE
 
 El usuario no conecta su cuenta ni concede permisos. Solo abre el enlace, revisa el evento y presiona guardar en Google Calendar. Esto reduce complejidad, evita OAuth en esta fase y mantiene la demo alineada con privacidad y seguridad.
 
-### Verificacion realizada
+### Verificación realizada
 
-| Verificacion | Resultado |
+| Verificación | Resultado |
 |---|---|
 | `docker compose up --build` | Servicios frontend, backend y DB ejecutan en Docker. |
 | `GET /health` | Valida estado de API y conexion DB. |
