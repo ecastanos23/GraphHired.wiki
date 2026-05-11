@@ -26,51 +26,54 @@
 
 ---
 
-## SECCION 1: ASPECTOS GENERALES DE LA ENTREGA
+## SECCIÓN 1: ASPECTOS GENERALES DE LA ENTREGA
 
 ### Introduccion
 
 GraphHired responde al reto de mejorar el proceso de busqueda de empleo para candidatos que necesitan entender no solo que vacantes existen, sino por que una oportunidad encaja con su perfil. En portales tradicionales, el candidato suele recibir listados extensos y poco explicables; el sistema no siempre muestra que habilidades coinciden, que vacios debe cerrar, si el salario se alinea con sus expectativas o si la modalidad y ubicacion hacen viable la postulacion.
 
-Para esta entrega final, el proyecto evoluciono de una prueba de concepto de arquitectura y matching hacia un MVP funcional de **Profile Manager agentico**. La solucion implementa un flujo completo con registro, login, carga de CV en PDF, extraccion de datos con Gemini, generacion de vacantes curadas, recomendaciones con porcentaje y explicacion del match, postulacion simulada con evidencia, seguimiento, citas y trazabilidad por agentes. La interfaz fue construida con Next.js, el backend con FastAPI, la orquestacion de agentes con LangGraph, y la persistencia con PostgreSQL y pgvector.
+Para esta entrega final, el proyecto evoluciono de una prueba de concepto de arquitectura y matching hacia un MVP funcional de **Profile Manager agentico**. La solución implementa un flujo completo con registro, login, carga de CV en PDF, extracción de datos con OpenAI, generación de vacantes curadas, recomendaciones con porcentaje y explicacion del match, postulacion simulada con evidencia, seguimiento, citas y trazabilidad por agentes. La interfaz fue construida con Next.js, el backend con FastAPI, la orquestacion de agentes con LangGraph, y la persistencia con PostgreSQL y pgvector.
 
-La idea de solucion implementada se basa en una arquitectura agentica con agentes especializados:
+La idea de solución implementada se basa en una arquitectura agentica con agentes especializados:
 
 | Agente | Responsabilidad en el MVP final | Evidencia en codigo |
 |---|---|---|
 | Agente de Perfil | Extrae texto del CV PDF, estructura datos, detecta vacios y prepara el perfil del candidato. | [`cv_profile_graph.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/cv_profile_graph.py), [`profile_agent.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/profile_agent.py) |
 | Agente de Vacantes | Genera y normaliza un dataset curado de vacantes en Colombia segun perfil y ubicacion. | [`vacancy_agent.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/vacancy_agent.py) |
 | Agente de Matching | Calcula score por habilidades, experiencia, salario y modalidad; produce desglose explicable. | [`matching_agent.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/matching_agent.py), [`application_agent.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/application_agent.py) |
-| Agente de Postulacion | Simula la postulacion, bloquea duplicados, guarda evidencia y estado. | [`matching.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/api/routes/matching.py), [`application_repository.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/repositories/application_repository.py) |
+| Agente de Postulación | Simula la postulacion, bloquea duplicados, guarda evidencia y estado. | [`matching.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/api/routes/matching.py), [`application_repository.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/repositories/application_repository.py) |
 | Agente de Seguimiento | Genera proximos pasos, agenda citas y construye enlaces prellenados de Google Calendar sin OAuth. | [`followup_agent.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/followup_agent.py), [`applications.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/api/routes/applications.py) |
 
 El contenido de esta entrega documenta la evolucion del Sprint 2, los cambios frente al Sprint 1, la arquitectura final, los principios y patrones aplicados, las funcionalidades demostrables, las evidencias de acceso a datos y las lecciones aprendidas.
 
 ---
 
-## SECCION 2: EVALUACION SPRINT ANTERIOR
+## SECCIÓN 2: EVALUACIÓN SPRINT ANTERIOR
 
 ### Retrospectiva del Sprint 1
 
-En la entrega anterior se documento la arquitectura base y una prueba inicial del flujo GraphHired. La retrospectiva del Sprint 1 uso la tecnica **Start / Stop / Continue**, enfocada en resolver bloqueos tecnicos y preparar el MVP final.
+En la entrega anterior se documentó la arquitectura base y una prueba inicial del flujo GraphHired. La retrospectiva del Sprint 1 usó la técnica **Start / Stop / Continue**, enfocada en resolver bloqueos tecnicos y preparar el MVP final.
 
 | Hallazgo Sprint 1 | Impacto | Accion aplicada en Sprint 2 |
 |---|---|---|
 | Inestabilidad de Docker y comunicacion entre frontend, backend y base de datos. | El registro y consumo de API podian fallar por errores de red o por orden de arranque. | Se ajusto `docker-compose.yml` con red `graphhired`, healthcheck de PostgreSQL y dependencia del backend sobre la base de datos saludable. |
 | Configuracion de base de datos mezclada entre SQLite y PostgreSQL. | El backend podia inicializar parametros incorrectos segun el motor activo. | Se centralizo la configuracion en [`config.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/core/config.py) y [`database.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/core/database.py). |
 | Riesgo de exponer secretos y llaves de proveedores. | La API key de IA no debe subirse a GitHub. | Se agrego `.env.example`, se mantiene `.env` fuera de versionamiento y `/health/ai` solo indica si la llave existe sin revelarla. |
-| Dependencia fragil del proveedor de IA. | Gemini puede fallar por cuota o disponibilidad. | El Agente de Perfil incorpora fallback local y fallback con modelo alternativo para que la demo continue aun si el proveedor no responde. |
+| Dependencia fragil del proveedor de IA. | OpenaAI puede fallar por cuota o disponibilidad. | El Agente de Perfil incorpora fallback local y fallback con modelo alternativo para que la demo continue aun si el proveedor no responde. |
 | Matching inicial poco explicable. | El usuario ve un porcentaje, pero no entiende la razon de la recomendacion. | Se implementaron `score_breakdown` y `match_explanation` por vacante, visibles en el dashboard. |
 | Falta de trazabilidad del flujo agentico. | Era dificil justificar que hizo cada agente y por que. | Se agrego la tabla `agent_events` y el endpoint `/api/agents/trace`. |
 
 ### Evidencias de reuniones y alineacion
 
-La alineacion del Sprint 2 se realizo con base en los hallazgos ya consignados en la wiki de arquitectura de la entrega anterior. El foco del equipo paso de validar infraestructura a completar el flujo de usuario final. La evidencia principal de avance queda reflejada en:
+La alineación del Sprint 2 se realizó con base en los hallazgos ya consignados en la wiki de arquitectura de la entrega anterior. El foco del equipo paso de validar infraestructura a completar el flujo de usuario final. La evidencia principal de avance queda reflejada en:
 
 - Wiki de Sprint anterior: https://github.com/ecastanos23/GraphHired/wiki/ARQUITECTURA-DEL-SISTEMA
 - Rama final del sprint: https://github.com/ecastanos23/GraphHired/tree/sprint2
 - Commit de entrega funcional: [`e4f15b1`](https://github.com/ecastanos23/GraphHired/commit/e4f15b1)
 - Backlog / Issues del repositorio: https://github.com/ecastanos23/GraphHired/issues
+Reunión:
+<img width="1600"  alt="image" src="https://github.com/user-attachments/assets/952b7a41-3f47-4ade-a8be-645245bfaadb" />
+
 
 ### Acciones de mejora cerradas
 
@@ -84,11 +87,11 @@ La alineacion del Sprint 2 se realizo con base en los hallazgos ya consignados e
 
 ---
 
-## SECCION 3: PLANIFICACION SPRINT ACTUAL
+## SECCIÓN 3: PLANIFICACIÓN SPRINT ACTUAL
 
 ### Objetivo del Sprint 2
 
-Completar la demo final de GraphHired con un flujo funcional end to end: autenticacion, carga de CV PDF, extraccion por IA, perfil editable, recomendaciones explicables, postulacion simulada, seguimiento, agendamiento de citas, enlace a Google Calendar y trazabilidad por agentes.
+Completar la demo final de GraphHired con un flujo funcional end to end: autenticación, carga de CV PDF, extracción por IA, perfil editable, recomendaciones explicables, postulación simulada, seguimiento, agendamiento de citas, enlace a Google Calendar y trazabilidad por agentes.
 
 ### Historias de usuario priorizadas
 
@@ -116,24 +119,24 @@ El alcance final se ajusto de forma conservadora: no se implemento scraping en v
 
 ---
 
-## SECCION 4: ASPECTOS ESTRUCTURALES Y ARQUITECTONICOS DE LA SOLUCION
+## SECCIÓN 4: ASPECTOS ESTRUCTURALES Y ARQUITECTONICOS DE LA SOLUCION
 
 ### Arquitectura propuesta
 
 GraphHired implementa una aplicacion web de arquitectura **Client/Server**, **Layered / Clean Architecture** y **Component-Based UI**. El cliente esta construido con Next.js y React, y funciona como capa de presentacion: captura el CV, muestra recomendaciones, permite postularse, agenda citas y despliega la trazabilidad. El servidor esta construido con FastAPI y concentra la logica de negocio, la orquestacion de agentes y la persistencia. La base de datos es PostgreSQL con pgvector, lo que permite persistir datos relacionales y embeddings vectoriales.
 
-FastAPI soporta esta arquitectura mediante `APIRouter`, dependencias inyectadas con `Depends`, modelos Pydantic para contratos de entrada/salida y separacion por modulos. En GraphHired, las rutas HTTP viven en `backend/app/api/routes`, la logica agentica vive en `backend/app/agents`, la persistencia se encapsula en `backend/app/repositories`, los modelos ORM estan en `backend/app/models/entities.py` y los esquemas de API en `backend/app/models/schemas.py`.
+FastAPI soporta esta arquitectura mediante `APIRouter`, dependencias inyectadas con `Depends`, modelos Pydantic para contratos de entrada/salida y separación por modulos. En GraphHired, las rutas HTTP viven en `backend/app/api/routes`, la logica agentica vive en `backend/app/agents`, la persistencia se encapsula en `backend/app/repositories`, los modelos ORM estan en `backend/app/models/entities.py` y los esquemas de API en `backend/app/models/schemas.py`.
 
-LangGraph se usa como motor de orquestacion para flujos deterministas y agenticos. En lugar de tener una funcion monolitica, el matching se modela como nodos encadenados: habilidades, experiencia, salario, modalidad y score total. La extraccion de CV tambien usa un grafo con nodos de extraccion de texto y analisis estructurado.
+LangGraph se usa como motor de orquestación para flujos deterministas y agenticos. En lugar de tener una funcion monolitica, el matching se modela como nodos encadenados: habilidades, experiencia, salario, modalidad y score total. La extraccion de CV tambien usa un grafo con nodos de extraccion de texto y analisis estructurado.
 
 ### Resumen de la arquitectura
 
-| Caracteristica | Definicion y justificacion en GraphHired |
+| Característica | Definición y justificación en GraphHired |
 |---|---|
-| Tipo de aplicacion | Web responsive. La UI corre en Next.js en `localhost:3000` y consume una API REST en FastAPI. |
+| Tipo de aplicación | Web responsive. La UI corre en Next.js en `localhost:3000` y consume una API REST en FastAPI. |
 | Estilo arquitectonico | Client/Server para separar UI y procesamiento; Layered/Clean Architecture para aislar rutas, agentes, repositorios y modelos; Component-Based en frontend; orientacion a agentes para el flujo de IA. |
 | Lenguajes | Python para backend y agentes; TypeScript/React para frontend; SQL para persistencia y migraciones iniciales. |
-| Aspectos tecnicos | Docker Compose, PostgreSQL, pgvector, SQLAlchemy, Pydantic, JWT, Gemini API, LangGraph, Google Calendar template links. |
+| Aspectos técnicos | Docker Compose, PostgreSQL, pgvector, SQLAlchemy, Pydantic, JWT, OpenAI API, LangGraph, Google Calendar template links. |
 | Frameworks | FastAPI, Next.js, React, TailwindCSS, LangGraph, SQLAlchemy, PyPDF2, Pydantic. |
 | Seguridad | Variables de entorno, `.env.example` sin secretos, hashing de passwords, JWT Bearer, sanitizacion de texto, validacion Pydantic y CORS limitado a `localhost:3000`. |
 
@@ -225,7 +228,7 @@ flowchart LR
     U[Usuario / Navegador] --> F[Frontend Next.js<br/>localhost:3000]
     F -->|REST JSON / FormData| B[Backend FastAPI<br/>localhost:8000]
     B -->|SQLAlchemy| DB[(PostgreSQL + pgvector<br/>localhost:5432)]
-    B -->|CV / embeddings / texto| G[Gemini API]
+    B -->|CV / embeddings / texto| G[OpenAI API]
     B -->|Template URL sin OAuth| C[Google Calendar]
     B --> S[Swagger / OpenAPI<br/>/docs]
 
@@ -298,9 +301,9 @@ erDiagram
     }
 ```
 
-La definicion inicial de tablas esta en [`backend/init.sql`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/init.sql). Los modelos ORM estan en [`entities.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/models/entities.py).
+La definición inicial de tablas esta en [`backend/init.sql`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/init.sql). Los modelos ORM están en [`entities.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/models/entities.py).
 
-### Arbol de directorios orientado a arquitectura
+### Árbol de directorios orientado a arquitectura
 
 ```text
 GraphHired/
@@ -324,7 +327,7 @@ GraphHired/
 
 ---
 
-## SECCION 5: PRINCIPIOS DE DISENO
+## SECCIÓN 5: PRINCIPIOS DE DISENO
 
 ### 5.1 Principios SOLID
 
@@ -348,7 +351,7 @@ GraphHired/
 | Polimorfismo | Los schemas Pydantic permiten diferentes respuestas estructuradas y validables para login, matching, citas y trazabilidad. El flujo de matching puede retornar respuestas semanticas o explicables segun endpoint. |
 | Fabricacion pura | Los agentes auxiliares como `application_agent.py` y `followup_agent.py` encapsulan logica que no pertenece naturalmente a una entidad ORM. |
 | Indireccion | La UI se comunica con `useApi`, no con `fetch` disperso en todos los componentes. El backend se comunica con Google Calendar mediante un constructor de URL, no con OAuth directo. |
-| Variaciones protegidas | La configuracion de Gemini, DB y modelos esta centralizada. Si cambia el proveedor de IA o el motor de base de datos, el impacto queda localizado. |
+| Variaciones protegidas | La configuracion de OpenaAI, DB y modelos esta centralizada. Si cambia el proveedor de IA o el motor de base de datos, el impacto queda localizado. |
 
 ### 5.3 Clean Code
 
@@ -422,11 +425,11 @@ GraphHired/
 | Clasificacion | Comportamiento |
 | Intencion | Permitir diferentes estrategias para obtener un resultado: IA principal, modelo alternativo o fallback local. |
 | Aplicabilidad | Extraccion de CV y matching cuando el proveedor externo puede fallar o no estar configurado. |
-| Estructura | Intento Gemini -> intento modelo alternativo -> extraccion local de respaldo. |
+| Estructura | Intento OpenAI-> intento modelo alternativo -> extraccion local de respaldo. |
 | Participantes | `analyze_profile_node`, `_generate_content_direct`, `_fallback_structured_profile`, `match_candidate_to_vacancy`. |
 | Colaboraciones | El nodo de analisis selecciona la estrategia disponible y siempre intenta devolver datos estructurados. |
 | Consecuencias | Positivas: demo mas resiliente. Negativas: el fallback local es menos preciso que el modelo generativo. |
-| Implementacion | Manejo de `GEMINI_API_KEY`, lista de modelos candidatos y fallback deterministico. |
+| Implementacion | Manejo de `OPENAI_API_KEY`, lista de modelos candidatos y fallback deterministico. |
 | Codigo de ejemplo | [`cv_profile_graph.py`](https://github.com/ecastanos23/GraphHired/blob/sprint2/backend/app/agents/cv_profile_graph.py). |
 | Usos conocidos | Seleccion de proveedores, motores de pago, algoritmos de ranking. |
 | Patrones relacionados | Adapter, Chain of Responsibility. |
@@ -542,7 +545,7 @@ El usuario no conecta su cuenta ni concede permisos. Solo abre el enlace, revisa
 |---|---|
 | `docker compose up --build` | Servicios frontend, backend y DB ejecutan en Docker. |
 | `GET /health` | Valida estado de API y conexion DB. |
-| `GET /health/ai` | Confirma si `GEMINI_API_KEY` esta configurada sin exponerla. |
+| `GET /health/ai` | Confirma si `OPENAI_API_KEY` esta configurada sin exponerla. |
 | `docker compose exec -T frontend npm run build` | Build frontend exitoso. |
 | `docker compose exec -T backend python -m compileall app` | Compilacion backend exitosa. |
 | Busqueda de secretos antes de push | No se encontraron llaves reales en archivos versionados. |
@@ -583,6 +586,6 @@ Casos de uso de IA en el producto:
 - Next.js Documentation: https://nextjs.org/docs
 - Docker Compose Documentation: https://docs.docker.com/compose/
 - LangGraph Documentation: https://docs.langchain.com/oss/python/langgraph/overview
-- Google Gemini API Documentation: https://ai.google.dev/gemini-api/docs
+- OpenaAI API Documentation: https://developers.openai.com/api/docs
 - pgvector Project: https://github.com/pgvector/pgvector
 - OWASP Top Ten Web Application Security Risks: https://owasp.org/www-project-top-ten/
