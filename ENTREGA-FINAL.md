@@ -71,7 +71,7 @@ La alineación del Sprint 2 se realizó con base en los hallazgos ya consignados
 - Rama final del sprint: https://github.com/ecastanos23/GraphHired/tree/sprint2
 - Commit de entrega funcional: [`e4f15b1`](https://github.com/ecastanos23/GraphHired/commit/e4f15b1)
 - Backlog / Issues del repositorio: https://github.com/ecastanos23/GraphHired/issues
-Reunión:
+- Reunión:
 <img width="1600"  alt="image" src="https://github.com/user-attachments/assets/952b7a41-3f47-4ade-a8be-645245bfaadb" />
 
 
