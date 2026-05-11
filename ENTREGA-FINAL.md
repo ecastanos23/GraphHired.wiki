@@ -1,6 +1,5 @@
 # ENTREGA 3: PRODUCTO FUNCIONAL - GRAPHHIRED
 
-## Portada
 
 **Proyecto:** GraphHired - Profile Manager Agentico para busqueda laboral explicable  
 **Entrega:** Entrega 3 - Producto funcional  
